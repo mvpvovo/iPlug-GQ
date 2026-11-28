@@ -1,10 +1,10 @@
-# iPlug GQ – Weekly social pack (27–29 Nov)
+# iPlug GQ – Weekly social pack (28–29 Nov)
 
 Generated from events.csv. Copy, paste and post. Tag the venue and promoter in every post, because their reposts bring you new followers.
 
 ## 1. WhatsApp Channel / Status broadcast (post Wednesday 12:00)
 ```
-🔌 *iPlug GQ Weekly Drop*: 27–29 Nov
+🔌 *iPlug GQ Weekly Drop*: 28–29 Nov
 Gqeberha is outside 🌴🔥
 
 📅 *Sat 28 Nov*: DJ Freedom Live Set
@@ -87,7 +87,7 @@ Forward this to your squad 🙌🏾
 
 Slide 1: cover graphic "THIS WEEKEND IN GQ" plus the date. Slides 2–10: one flyer per slide (start with the free events and the Sponsored pick).
 ```
-This weekend in GQ 🔌 27–29 Nov
+This weekend in GQ 🔌 28–29 Nov
 
 18 gigs, 10 free entry. Swipe and tag who you're pulling up with 👀
 
