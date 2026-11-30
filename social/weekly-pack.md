@@ -1,23 +1,23 @@
-# iPlug GQ – Weekly social pack (29–29 Nov)
+# iPlug GQ – Weekly social pack (3–6 Dec)
 
 Generated from events.csv. Copy, paste and post. Tag the venue and promoter in every post, because their reposts bring you new followers.
 
 ## 1. WhatsApp Channel / Status broadcast (post Wednesday 12:00)
 ```
-🔌 *iPlug GQ Weekly Drop*: 29–29 Nov
+🔌 *iPlug GQ Weekly Drop*: 3–6 Dec
 Gqeberha is outside 🌴🔥
 
-📅 *Sun 29 Nov*: Soulful Sunday
-📍 Monde's Lifestyle  🆓 FREE
-🔗 https://ipluggq.com/events/128-soulful-sunday-mondes-lifestyle.html
+📅 *Sat 5 Dec*: Beach Boutique 2026: Deep Brew Sundaze
+📍 Happy Valley
+🔗 https://ipluggq.com/events/90-beach-boutique-2026-deep-brew-sundaze-happy-valley.html
 
-📅 *Sun 29 Nov*: Live Music with Yanga Happy Soul and the Band
-📍 50 Lifestyle & Lounge  🆓 FREE
-🔗 https://ipluggq.com/events/110-live-music-with-yanga-happy-soul-and-the-band-50-lifestyle-and-lounge.html
+📅 *Sat 5 Dec*: DSP Fest
+📍 Daleview Rugby Field
+🔗 https://ipluggq.com/events/99-dsp-fest-daleview-rugby-field.html
 
-📅 *Sun 29 Nov*: DJ Mbee Birthday Celebration
-📍 Ekupholeni Cocktail Lounge
-🔗 https://ipluggq.com/events/95-dj-mbee-birthday-celebration-ekupholeni-cocktail-lounge.html
+📅 *Sat 5 Dec*: Festive Elegance
+📍 KwaMagxaki Butchery
+🔗 https://ipluggq.com/events/112-festive-elegance-kwamagxaki-butchery.html
 
 See all 3 gigs 👉 https://ipluggq.com/this-weekend.html
 Forward this to your squad 🙌🏾
@@ -27,13 +27,13 @@ Forward this to your squad 🙌🏾
 
 Slide 1: cover graphic "THIS WEEKEND IN GQ" plus the date. Slides 2–10: one flyer per slide (start with the free events and the Sponsored pick).
 ```
-This weekend in GQ 🔌 29–29 Nov
+This weekend in GQ 🔌 3–6 Dec
 
-3 gigs, 2 free entry. Swipe and tag who you're pulling up with 👀
+3 gigs, 0 free entry. Swipe and tag who you're pulling up with 👀
 
-▪️ Sun 29 Nov: Soulful Sunday @ Monde's Lifestyle
-▪️ Sun 29 Nov: Live Music with Yanga Happy Soul and the Band @ 50 Lifestyle & Lounge
-▪️ Sun 29 Nov: DJ Mbee Birthday Celebration @ Ekupholeni Cocktail Lounge
+▪️ Sat 5 Dec: Beach Boutique 2026: Deep Brew Sundaze @ Happy Valley
+▪️ Sat 5 Dec: DSP Fest @ Daleview Rugby Field
+▪️ Sat 5 Dec: Festive Elegance @ KwaMagxaki Butchery
 
 Full guide + directions: link in bio (ipluggq.com/this-weekend)
 
@@ -44,18 +44,18 @@ Full guide + directions: link in bio (ipluggq.com/this-weekend)
 ```
 HOOK (0–2s, text on screen): "POV: you live in GQ and have no plans this weekend 😩"
 BEAT DROP → quick cuts of 4–6 flyers (1.5s each) with a text overlay of day + venue
-  • Sun 29 Nov | Soulful Sunday | Monde's Lifestyle
-  • Sun 29 Nov | Live Music with Yanga Happy Soul and the Band | 50 Lifestyle & Lounge
-  • Sun 29 Nov | DJ Mbee Birthday Celebration | Ekupholeni Cocktail Lounge
+  • Sat 5 Dec | Beach Boutique 2026: Deep Brew Sundaze | Happy Valley
+  • Sat 5 Dec | DSP Fest | Daleview Rugby Field
+  • Sat 5 Dec | Festive Elegance | KwaMagxaki Butchery
 END CARD: "All the gigs → ipluggq.com 🔌 Follow for the weekly drop"
 Sound: whatever amapiano track is trending this week. Caption: "Which one are you pulling up to? 👇🏾"
 ```
 
 ## 4. X / Facebook groups (one post per event, Thu–Sat)
 ```
-Soulful Sunday 📍 Monde's Lifestyle · Sun 29 Nov. Free entry 🆓 https://ipluggq.com/events/128-soulful-sunday-mondes-lifestyle.html #Gqeberha #iPlugGQ
-Live Music with Yanga Happy Soul and the Band 📍 50 Lifestyle & Lounge · Sun 29 Nov. Free entry 🆓 https://ipluggq.com/events/110-live-music-with-yanga-happy-soul-and-the-band-50-lifestyle-and-lounge.html #Gqeberha #iPlugGQ
-DJ Mbee Birthday Celebration 📍 Ekupholeni Cocktail Lounge · Sun 29 Nov. https://ipluggq.com/events/95-dj-mbee-birthday-celebration-ekupholeni-cocktail-lounge.html #Gqeberha #iPlugGQ
+Beach Boutique 2026: Deep Brew Sundaze 📍 Happy Valley · Sat 5 Dec. https://ipluggq.com/events/90-beach-boutique-2026-deep-brew-sundaze-happy-valley.html #Gqeberha #iPlugGQ
+DSP Fest 📍 Daleview Rugby Field · Sat 5 Dec. https://ipluggq.com/events/99-dsp-fest-daleview-rugby-field.html #Gqeberha #iPlugGQ
+Festive Elegance 📍 KwaMagxaki Butchery · Sat 5 Dec. https://ipluggq.com/events/112-festive-elegance-kwamagxaki-butchery.html #Gqeberha #iPlugGQ
 ```
 
 ## 5. Venue / promoter outreach (send Thursday)
@@ -66,7 +66,7 @@ Hi 👋🏾 iPlug GQ here. Your event is live on Gqeberha's gig guide 🔥
 <EVENT LINK>
 Feel free to share it on your status and pages, because the page includes directions and a WhatsApp share button. We list future events for free. Just send us the flyer every week 🙌🏾
 ```
-Venues this week: 50 Lifestyle & Lounge, Ekupholeni Cocktail Lounge, Monde's Lifestyle
+Venues this week: Daleview Rugby Field, Happy Valley, KwaMagxaki Butchery
 
 ## 6. Sell tickets with iPlug GQ (promoter network)
 
@@ -75,4 +75,4 @@ Send this to organisers who sell on Quicket. Once they add you, paste your uniqu
 Hi 👋🏾 iPlug GQ here. Your event is listed free on Gqeberha's gig guide 🔥
 Want us to sell tickets for you too? Add *iPlug GQ* to your Quicket promoter network (10% per ticket). We'll put a Get Tickets button on your listing and push it on our WhatsApp, IG and TikTok. You only pay on tickets we actually sell 🎟️🙌🏾
 ```
-Events not marked free and without a ticket link yet: DJ Mbee Birthday Celebration @ Ekupholeni Cocktail Lounge
+Events not marked free and without a ticket link yet: Beach Boutique 2026: Deep Brew Sundaze @ Happy Valley, DSP Fest @ Daleview Rugby Field, Festive Elegance @ KwaMagxaki Butchery
