@@ -159,11 +159,14 @@ def load_events(path):
             }
             e["slug"] = event_slug(e)
             e["url"] = f"{SITE}/events/{e['slug']}.html"
-            e["time"] = guess_start_time(e["desc"])
+            start_time = g("Start Time")
+            e["time"] = None if start_time.upper() == "TBA" else (
+                start_time or guess_start_time(e["desc"])
+            )
             e["area"] = area_for(e)
             e["free"] = is_free(e)
             out.append(e)
-    out.sort(key=lambda x: (x["date"], x["time"]))
+    out.sort(key=lambda x: (x["date"], x["time"] or ""))
     return out
 
 # ---------------------------------------------------------------- templates
@@ -238,7 +241,7 @@ def page(title, desc, canonical, body, og_image=DEFAULT_IMG, jsonld=None, og_typ
 def card(e):
     return f"""<a class="card" href="{SITE}/events/{e['slug']}.html">
 <img loading="lazy" src="{esc(e['flyer'])}" alt="{esc(e['title'])} flyer">
-<div class="b"><div class="d">{short_date(e['date'])} · {e['time']}</div><h3>{esc(e['title'])}</h3>
+<div class="b"><div class="d">{short_date(e['date'])}{f" · {e['time']}" if e['time'] else ""}</div><h3>{esc(e['title'])}</h3>
 <div class="v">{esc(e['venue'])}</div></div></a>"""
 
 def area_links():
@@ -246,7 +249,8 @@ def area_links():
         f'<a href="{SITE}/areas/{s}.html">{esc(n)}</a>' for s, (n, _) in AREAS.items()) + "</p>"
 
 def event_jsonld(e):
-    start = f"{e['date'].isoformat()}T{e['time']}:00+02:00"
+    start = (f"{e['date'].isoformat()}T{e['time']}:00+02:00"
+             if e["time"] else e["date"].isoformat())
     ld = {
         "@context": "https://schema.org",
         "@type": "Event",
@@ -338,7 +342,7 @@ def render_event(e, all_events, today):
     {chips}
     <h1>{esc(e['title'])}</h1>
     <div class="meta">
-      <div>📅 <strong>{nice_date(e['date'])}</strong> · from {e['time']}</div>
+      <div>📅 <strong>{nice_date(e['date'])}</strong>{f" · from {e['time']}" if e['time'] else ""}</div>
       <div>📍 <strong>{esc(e['venue'])}</strong>, {esc(e['location'])}</div>
     </div>
     <p>{esc(e['desc'])}</p>

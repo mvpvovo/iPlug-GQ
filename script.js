@@ -333,7 +333,8 @@ function parseEventsCsv(csv) {
         description: headers.indexOf('event description'),
         category: headers.indexOf('category'),
         latitude: headers.indexOf('latitude'),
-        longitude: headers.indexOf('longitude')
+        longitude: headers.indexOf('longitude'),
+        startTime: headers.indexOf('start time')
     };
 
     const categoryLabels = {
@@ -359,6 +360,7 @@ function parseEventsCsv(csv) {
         const rawCategory = getVal('category').toLowerCase().replace(/\s+/g, '');
         const latitude = getVal('latitude');
         const longitude = getVal('longitude');
+        const startTime = getVal('startTime');
 
         if (!title || !rawDate || !venueName) {
             console.warn(`Row ${index + 2} skipped due to missing essential fields`);
@@ -407,7 +409,8 @@ function parseEventsCsv(csv) {
             isFree,
             ticketUrl,
             latitude,
-            longitude
+            longitude,
+            startTime
         });
     });
 
@@ -912,8 +915,23 @@ function setupEventCardHandlers() {
 // ==========================================
 function createGoogleCalendarLink(event) {
     const cleanDate = event.date.replace(/-/g, '');
-    const start = `${cleanDate}T160000Z`;
-    const end = `${cleanDate}T235959Z`;
+    let start;
+    let end;
+    if ((event.startTime || '').toUpperCase() === 'TBA') {
+        const [year, month, day] = event.date.split('-').map(Number);
+        const nextDay = new Date(Date.UTC(year, month - 1, day + 1))
+            .toISOString().slice(0, 10).replace(/-/g, '');
+        start = cleanDate;
+        end = nextDay;
+    } else {
+        const time = /^([01]\d|2[0-3]):([0-5]\d)$/.exec(event.startTime || '');
+        start = time
+            ? new Date(`${event.date}T${event.startTime}:00+02:00`).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '')
+            : `${cleanDate}T160000Z`;
+        end = time
+            ? new Date(`${event.date}T23:59:59+02:00`).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '')
+            : `${cleanDate}T235959Z`;
+    }
     const title = encodeURIComponent(event.title);
     const details = encodeURIComponent(`${event.description}\n\nVenue: ${event.venueName}, ${event.location}\nDiscover more on iPlug GQ: ${iplugEventUrl(event)}`);
     const location = encodeURIComponent(`${event.venueName}, ${event.location}, Gqeberha`);

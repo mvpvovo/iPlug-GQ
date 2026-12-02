@@ -33,8 +33,9 @@ Website: [https://ipluggq.com](https://ipluggq.com)
 
 1. Open `iPlugGQ_Weekly_Events.xlsx` and add/edit rows on the **Events** tab.
 2. Ensure dates are formatted as `YYYY-MM-DD`. Leave **Event ID** blank for new events (the system automatically generates persistent IDs).
-3. Export or download the **Events** sheet as a standard CSV file named `events.csv`.
-4. Commit and push `events.csv` to GitHub. The live site at `ipluggq.com` automatically loads and renders the updated list.
+3. Optional: add a **Start Time** column when you need to specify a start time separately. Use `HH:MM`, or `TBA` when the flyer does not show a time; `TBA` keeps the event date-only and creates an all-day calendar entry.
+4. Export or download the **Events** sheet as a standard CSV file named `events.csv`.
+5. Commit and push `events.csv` to GitHub. The live site at `ipluggq.com` automatically loads and renders the updated list.
 
 ## Prime Slots for Featured Events and Venues
 
