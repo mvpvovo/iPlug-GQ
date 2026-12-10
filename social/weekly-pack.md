@@ -7,13 +7,13 @@ Generated from events.csv. Copy, paste and post. Tag the venue and promoter in e
 🔌 *iPlug GQ Weekly Drop*: 10–13 Dec
 Gqeberha is outside 🌴🔥
 
-📅 *Fri 11 Dec*: FRIDAY JUST GOT BETTER
+📅 *Fri 11 Dec*: Feel Good Fridays with Pastor The DJ
 📍 Tiger's Milk Moffett on Main
-🔗 https://ipluggq.com/events/146-friday-just-got-better-tigers-milk-moffett-on-main.html
+🔗 https://ipluggq.com/events/146-feel-good-fridays-with-pastor-the-dj-tigers-milk-moffett-on-main.html
 
-📅 *Sat 12 Dec*: THE FINAL IS CALLING
+📅 *Sat 12 Dec*: Chiefs vs Pirates Final: Screening & After Party
 📍 Tiger's Milk Moffett on Main
-🔗 https://ipluggq.com/events/147-the-final-is-calling-tigers-milk-moffett-on-main.html
+🔗 https://ipluggq.com/events/147-chiefs-vs-pirates-final-screening-and-after-party-tigers-milk-moffett.html
 
 📅 *Sat 12 Dec*: All White Party: Youth Endalal
 📍 Kwa Jeya Lounge
@@ -23,9 +23,9 @@ Gqeberha is outside 🌴🔥
 📍 Jimmy's Lounge
 🔗 https://ipluggq.com/events/111-paul-mtirara-the-chill-factor-jimmys-lounge.html
 
-📅 *Sun 13 Dec*: RYAN THE DJ. DWSON
+📅 *Sun 13 Dec*: Deep Brew Sundaze: Ryan The DJ & DWSON
 📍 Rooftop Garden Bar  🆓 FREE
-🔗 https://ipluggq.com/events/148-ryan-the-dj-dwson-rooftop-garden-bar.html
+🔗 https://ipluggq.com/events/148-deep-brew-sundaze-ryan-the-dj-and-dwson-rooftop-garden-bar.html
 
 📅 *Sun 13 Dec*: One Tribe Experience: Dlala Thukzin
 📍 The Gallery on Produce
@@ -47,11 +47,11 @@ This weekend in GQ 🔌 10–13 Dec
 
 7 gigs, 1 free entry. Swipe and tag who you're pulling up with 👀
 
-▪️ Fri 11 Dec: FRIDAY JUST GOT BETTER @ Tiger's Milk Moffett on Main
-▪️ Sat 12 Dec: THE FINAL IS CALLING @ Tiger's Milk Moffett on Main
+▪️ Fri 11 Dec: Feel Good Fridays with Pastor The DJ @ Tiger's Milk Moffett on Main
+▪️ Sat 12 Dec: Chiefs vs Pirates Final: Screening & After Party @ Tiger's Milk Moffett on Main
 ▪️ Sat 12 Dec: All White Party: Youth Endalal @ Kwa Jeya Lounge
 ▪️ Sun 13 Dec: Paul Mtirara: The Chill Factor @ Jimmy's Lounge
-▪️ Sun 13 Dec: RYAN THE DJ. DWSON @ Rooftop Garden Bar
+▪️ Sun 13 Dec: Deep Brew Sundaze: Ryan The DJ & DWSON @ Rooftop Garden Bar
 ▪️ Sun 13 Dec: One Tribe Experience: Dlala Thukzin @ The Gallery on Produce
 ▪️ Sun 13 Dec: Deep House Meets Private Lounjos @ Oom Cola Gqalane's Tavern
 
@@ -64,11 +64,11 @@ Full guide + directions: link in bio (ipluggq.com/this-weekend)
 ```
 HOOK (0–2s, text on screen): "POV: you live in GQ and have no plans this weekend 😩"
 BEAT DROP → quick cuts of 4–6 flyers (1.5s each) with a text overlay of day + venue
-  • Fri 11 Dec | FRIDAY JUST GOT BETTER | Tiger's Milk Moffett on Main
-  • Sat 12 Dec | THE FINAL IS CALLING | Tiger's Milk Moffett on Main
+  • Fri 11 Dec | Feel Good Fridays with Pastor The DJ | Tiger's Milk Moffett on Main
+  • Sat 12 Dec | Chiefs vs Pirates Final: Screening & After Party | Tiger's Milk Moffett on Main
   • Sat 12 Dec | All White Party: Youth Endalal | Kwa Jeya Lounge
   • Sun 13 Dec | Paul Mtirara: The Chill Factor | Jimmy's Lounge
-  • Sun 13 Dec | RYAN THE DJ. DWSON | Rooftop Garden Bar
+  • Sun 13 Dec | Deep Brew Sundaze: Ryan The DJ & DWSON | Rooftop Garden Bar
   • Sun 13 Dec | One Tribe Experience: Dlala Thukzin | The Gallery on Produce
 END CARD: "All the gigs → ipluggq.com 🔌 Follow for the weekly drop"
 Sound: whatever amapiano track is trending this week. Caption: "Which one are you pulling up to? 👇🏾"
@@ -76,11 +76,11 @@ Sound: whatever amapiano track is trending this week. Caption: "Which one are yo
 
 ## 4. X / Facebook groups (one post per event, Thu–Sat)
 ```
-FRIDAY JUST GOT BETTER 📍 Tiger's Milk Moffett on Main · Fri 11 Dec. https://ipluggq.com/events/146-friday-just-got-better-tigers-milk-moffett-on-main.html #Gqeberha #iPlugGQ
-THE FINAL IS CALLING 📍 Tiger's Milk Moffett on Main · Sat 12 Dec. https://ipluggq.com/events/147-the-final-is-calling-tigers-milk-moffett-on-main.html #Gqeberha #iPlugGQ
+Feel Good Fridays with Pastor The DJ 📍 Tiger's Milk Moffett on Main · Fri 11 Dec. https://ipluggq.com/events/146-feel-good-fridays-with-pastor-the-dj-tigers-milk-moffett-on-main.html #Gqeberha #iPlugGQ
+Chiefs vs Pirates Final: Screening & After Party 📍 Tiger's Milk Moffett on Main · Sat 12 Dec. https://ipluggq.com/events/147-chiefs-vs-pirates-final-screening-and-after-party-tigers-milk-moffett.html #Gqeberha #iPlugGQ
 All White Party: Youth Endalal 📍 Kwa Jeya Lounge · Sat 12 Dec. https://ipluggq.com/events/120-all-white-party-youth-endalal-kwa-jeya-lounge.html #Gqeberha #iPlugGQ
 Paul Mtirara: The Chill Factor 📍 Jimmy's Lounge · Sun 13 Dec. https://ipluggq.com/events/111-paul-mtirara-the-chill-factor-jimmys-lounge.html #Gqeberha #iPlugGQ
-RYAN THE DJ. DWSON 📍 Rooftop Garden Bar · Sun 13 Dec. Free entry 🆓 https://ipluggq.com/events/148-ryan-the-dj-dwson-rooftop-garden-bar.html #Gqeberha #iPlugGQ
+Deep Brew Sundaze: Ryan The DJ & DWSON 📍 Rooftop Garden Bar · Sun 13 Dec. Free entry 🆓 https://ipluggq.com/events/148-deep-brew-sundaze-ryan-the-dj-and-dwson-rooftop-garden-bar.html #Gqeberha #iPlugGQ
 One Tribe Experience: Dlala Thukzin 📍 The Gallery on Produce · Sun 13 Dec. https://ipluggq.com/events/72-one-tribe-experience-dlala-thukzin-the-gallery-on-produce.html #Gqeberha #iPlugGQ
 Deep House Meets Private Lounjos 📍 Oom Cola Gqalane's Tavern · Sun 13 Dec. https://ipluggq.com/events/96-deep-house-meets-private-lounjos-oom-cola-gqalanes-tavern.html #Gqeberha #iPlugGQ
 ```
@@ -102,4 +102,4 @@ Send this to organisers who sell on Quicket. Once they add you, paste your uniqu
 Hi 👋🏾 iPlug GQ here. Your event is listed free on Gqeberha's gig guide 🔥
 Want us to sell tickets for you too? Add *iPlug GQ* to your Quicket promoter network (10% per ticket). We'll put a Get Tickets button on your listing and push it on our WhatsApp, IG and TikTok. You only pay on tickets we actually sell 🎟️🙌🏾
 ```
-Events not marked free and without a ticket link yet: FRIDAY JUST GOT BETTER @ Tiger's Milk Moffett on Main, THE FINAL IS CALLING @ Tiger's Milk Moffett on Main, All White Party: Youth Endalal @ Kwa Jeya Lounge, Paul Mtirara: The Chill Factor @ Jimmy's Lounge, One Tribe Experience: Dlala Thukzin @ The Gallery on Produce, Deep House Meets Private Lounjos @ Oom Cola Gqalane's Tavern
+Events not marked free and without a ticket link yet: Feel Good Fridays with Pastor The DJ @ Tiger's Milk Moffett on Main, Chiefs vs Pirates Final: Screening & After Party @ Tiger's Milk Moffett on Main, All White Party: Youth Endalal @ Kwa Jeya Lounge, Paul Mtirara: The Chill Factor @ Jimmy's Lounge, One Tribe Experience: Dlala Thukzin @ The Gallery on Produce, Deep House Meets Private Lounjos @ Oom Cola Gqalane's Tavern
