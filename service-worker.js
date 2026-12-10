@@ -1,4 +1,4 @@
-const CACHE_NAME = 'iplug-gq-v3.7';
+const CACHE_NAME = 'iplug-gq-v3.8';
 const APP_SHELL = [
   './',
   './index.html',
@@ -152,13 +152,14 @@ self.addEventListener('fetch', event => {
         }
         return response;
       })
-      .catch(() => {
-        return caches.match(request).then(cached => {
-          if (cached) return cached;
-          if (request.mode === 'navigate') {
-            return caches.match('./index.html') || caches.match('./');
-          }
-        });
+      .catch(async () => {
+        const cached = await caches.match(request);
+        if (cached) return cached;
+        if (request.mode === 'navigate') {
+          const shell = (await caches.match('./index.html')) || (await caches.match('./'));
+          if (shell) return shell;
+        }
+        return Response.error();
       })
   );
 });
@@ -188,7 +189,12 @@ self.addEventListener('push', event => {
 // Handle Notification Click
 self.addEventListener('notificationclick', event => {
   event.notification.close();
-  const urlToOpen = event.notification.data?.url || './';
+  // Only ever open pages on this site from a notification
+  let urlToOpen = new URL('./', self.location.origin).href;
+  try {
+    const target = new URL(event.notification.data?.url || './', self.location.origin);
+    if (target.origin === self.location.origin) urlToOpen = target.href;
+  } catch (e) { /* keep the default */ }
   event.waitUntil(
     clients.matchAll({ type: 'window' }).then(windowClients => {
       for (const client of windowClients) {

@@ -508,7 +508,8 @@ async function setupNMFTeaser() {
         }
 
         teaserGrid.innerHTML = latest.map(r => {
-            const firstLink = r.links?.youtube || r.links?.spotify || r.links?.apple || r.links?.soundcloud || r.links?.other || 'music-friday.html';
+            const firstLink = [r.links?.youtube, r.links?.spotify, r.links?.apple, r.links?.soundcloud, r.links?.other]
+                .find(link => link && isValidUrl(link)) || 'music-friday.html';
             const genreLabel = GENRE_LABELS[r.genre] || r.genre || 'Music';
             const coverArtUrl = r.coverArt || 'https://ik.imagekit.io/vurvay/placeholder/IMG_9774.jpg?tr=w-160,h-160,fo-auto';
 
@@ -633,7 +634,7 @@ function setupSubmissionForm() {
         }
 
         // Open WhatsApp directly with prefilled details
-        window.open(`https://wa.me/27815294035?text=${waText}`, '_blank');
+        window.open(`https://wa.me/27815294035?text=${waText}`, '_blank', 'noopener,noreferrer');
 
         form.reset();
     });
@@ -867,9 +868,9 @@ function escapeHtml(str) {
 }
 
 function isValidUrl(string) {
+    // Reject javascript:, data: and other non-web schemes (new URL() alone accepts them)
     try {
-        new URL(string);
-        return true;
+        return ['http:', 'https:'].includes(new URL(string).protocol);
     } catch (_) {
         return false;
     }

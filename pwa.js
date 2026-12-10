@@ -43,13 +43,52 @@ class iPlugPWA {
 
     loadSavedData() {
         try {
-            this.savedEvents = JSON.parse(localStorage.getItem(this.SAVED_EVENTS_KEY)) || [];
-            this.eventReminders = JSON.parse(localStorage.getItem(this.EVENT_REMINDERS_KEY)) || {};
+            const saved = JSON.parse(localStorage.getItem(this.SAVED_EVENTS_KEY));
+            const reminders = JSON.parse(localStorage.getItem(this.EVENT_REMINDERS_KEY));
+            this.savedEvents = Array.isArray(saved) ? saved.filter(e => e && typeof e === 'object') : [];
+            this.eventReminders = reminders && typeof reminders === 'object' && !Array.isArray(reminders) ? reminders : {};
         } catch {
             this.savedEvents = [];
             this.eventReminders = {};
         }
+        this.pruneExpiredReminders();
         this.updateSavedCounts();
+        this.rescheduleReminders();
+    }
+
+    // Reminders whose event day has passed are no longer useful
+    pruneExpiredReminders() {
+        const now = new Date();
+        const todayStr = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
+        let changed = false;
+        Object.keys(this.eventReminders).forEach(id => {
+            const reminder = this.eventReminders[id];
+            if (!reminder || typeof reminder.eventDate !== 'string' || reminder.eventDate < todayStr) {
+                delete this.eventReminders[id];
+                changed = true;
+            }
+        });
+        if (changed) this.persistStorage();
+    }
+
+    // setTimeout() timers die when the tab closes, so re-arm pending reminders on every visit
+    rescheduleReminders() {
+        if (!('Notification' in window) || Notification.permission !== 'granted') return;
+        Object.values(this.eventReminders).forEach(reminder => {
+            const time = new Date(reminder.notificationTime);
+            if (Number.isNaN(time.getTime())) return;
+            const event = this.savedEvents.find(e => e.id == reminder.eventId) ||
+                { id: reminder.eventId, title: reminder.eventTitle, venueName: '' };
+            this.scheduleNotification(event, time);
+        });
+    }
+
+    safeImageUrl(url) {
+        const fallback = 'https://ik.imagekit.io/vurvay/placeholder/IMG_9774.jpg?tr=w-160,h-160,f-auto';
+        const value = String(url || '').trim();
+        if (!/^https:\/\//i.test(value)) return fallback;
+        if (!value.includes('ik.imagekit.io') || value.includes('tr=')) return value;
+        return `${value}${value.includes('?') ? '&' : '?'}tr=w-160,h-160,f-auto`;
     }
 
     isEventSaved(eventId) {
@@ -108,7 +147,8 @@ class iPlugPWA {
             '30min': 30 * 60 * 1000
         };
 
-        const eventDate = new Date(`${event.date}T18:00:00`);
+        const startTime = /^([01]\d|2[0-3]):([0-5]\d)$/.test(event.startTime || '') ? event.startTime : '18:00';
+        const eventDate = new Date(`${event.date}T${startTime}:00+02:00`);
         const reminderMs = reminderTimes[reminderType] || (3 * 60 * 60 * 1000);
         const notificationTime = new Date(eventDate.getTime() - reminderMs);
 
@@ -143,9 +183,11 @@ class iPlugPWA {
             console.error('Notification permission error:', e);
         }
 
-        if (permissionGranted) {
+        if (permissionGranted && notificationTime.getTime() <= Date.now()) {
+            this.showNotification(`"${event.title}" starts soon, so that reminder time has already passed. It's saved in My Events.`, 'info');
+        } else if (permissionGranted) {
             this.scheduleNotification(event, notificationTime);
-            this.showNotification(`Reminder set for "${event.title}"!`, 'success');
+            this.showNotification(`Reminder set for "${event.title}"! Keep iPlug GQ open or installed to get the alert.`, 'success');
         } else {
             this.showNotification(`Reminder saved to My Events list!`, 'info');
         }
@@ -186,17 +228,18 @@ class iPlugPWA {
                 savedList.innerHTML = `<p class="no-saved"><i class="far fa-heart"></i><br>No saved gigs yet. Browse events and tap Save to build your weekend plans!</p>`;
             } else {
                 savedList.innerHTML = this.savedEvents.map(event => {
-                    const flyer = event.flyer ? `${event.flyer}?tr=w-160,h-160,f-auto` : 'https://ik.imagekit.io/vurvay/placeholder/IMG_9774.jpg';
+                    const flyer = this.safeImageUrl(event.flyer);
+                    const eventId = Number(event.id);
                     const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${event.venueName}, ${event.location}, Gqeberha`)}`;
                     return `
-                        <div class="saved-item" data-id="${event.id}">
-                            <img src="${flyer}" alt="${this.escapeHtml(event.title)}" class="saved-img" onerror="this.src='https://ik.imagekit.io/vurvay/placeholder/IMG_9774.jpg'">
+                        <div class="saved-item" data-id="${eventId}">
+                            <img src="${this.escapeHtml(flyer)}" alt="${this.escapeHtml(event.title)}" class="saved-img" onerror="this.src='https://ik.imagekit.io/vurvay/placeholder/IMG_9774.jpg'">
                             <div class="saved-info">
                                 <h4>${this.escapeHtml(event.title)}</h4>
-                                <p><i class="far fa-calendar"></i> ${event.date}</p>
+                                <p><i class="far fa-calendar"></i> ${this.escapeHtml(event.date)}</p>
                                 <p><a href="${mapsUrl}" target="_blank" rel="noopener noreferrer" style="color:var(--text-muted);"><i class="fas fa-location-dot"></i> ${this.escapeHtml(event.venueName)}</a></p>
                                 <div style="display:flex; gap:8px; margin-top:auto; padding-top:6px;">
-                                    <button onclick="window.iplugPWA.unsaveEvent(${event.id})" class="btn-remove">
+                                    <button onclick="window.iplugPWA.unsaveEvent(${eventId})" class="btn-remove">
                                         <i class="fas fa-trash-can"></i> Remove
                                     </button>
                                 </div>
@@ -214,13 +257,13 @@ class iPlugPWA {
             } else {
                 remindersList.innerHTML = reminders.map(reminder => {
                     return `
-                        <div class="reminder-item" data-id="${reminder.eventId}">
+                        <div class="reminder-item" data-id="${Number(reminder.eventId)}">
                             <div class="reminder-info">
                                 <h4>${this.escapeHtml(reminder.eventTitle)}</h4>
                                 <p><i class="far fa-clock"></i> Reminder: <strong>${this.formatReminderType(reminder.reminderType)} before</strong></p>
-                                <p><i class="far fa-calendar"></i> Event Date: ${reminder.eventDate}</p>
+                                <p><i class="far fa-calendar"></i> Event Date: ${this.escapeHtml(reminder.eventDate)}</p>
                                 <div style="display:flex; gap:8px; margin-top:auto; padding-top:6px;">
-                                    <button onclick="window.iplugPWA.removeReminder(${reminder.eventId})" class="btn-remove">
+                                    <button onclick="window.iplugPWA.removeReminder(${Number(reminder.eventId)})" class="btn-remove">
                                         <i class="fas fa-bell-slash"></i> Cancel
                                     </button>
                                 </div>
@@ -241,7 +284,7 @@ class iPlugPWA {
             '1hour': '1 hour',
             '30min': '30 minutes'
         };
-        return types[type] || type;
+        return types[type] || this.escapeHtml(type);
     }
 
     showReminderModal(event) {
@@ -302,7 +345,9 @@ class iPlugPWA {
         const now = new Date();
         const diff = notificationTime.getTime() - now.getTime();
 
-        if (diff > 0) {
+        // setTimeout overflows past ~24.8 days and would fire immediately; far-off
+        // reminders get armed by rescheduleReminders() on a later visit instead.
+        if (diff > 0 && diff <= 2147483647) {
             setTimeout(() => {
                 this.showBrowserNotification(event);
             }, diff);

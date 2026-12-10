@@ -209,12 +209,13 @@ function loadEvents() {
             }
             return response.text();
         }),
-        fetch('prime-slots.json').then(response => {
-            if (!response.ok) {
-                throw new Error(`HTTP ${response.status} loading prime-slots.json`);
-            }
-            return response.json();
-        })
+        // Sponsored slots are optional: a missing or broken prime-slots.json must never take the guide down
+        fetch('prime-slots.json')
+            .then(response => (response.ok ? response.json() : []))
+            .catch(error => {
+                console.warn('Could not load prime-slots.json:', error);
+                return [];
+            })
     ])
         .then(([csv, primeSlotsData]) => {
             const events = parseEventsCsv(csv);
@@ -249,7 +250,8 @@ function loadEvents() {
 
 function parsePrimeSlots(data, events) {
     if (!Array.isArray(data)) {
-        throw new Error('prime-slots.json must contain an array.');
+        console.warn('prime-slots.json must contain an array; ignoring it.');
+        return [];
     }
 
     return data.map((slot, index) => {
@@ -263,14 +265,16 @@ function parsePrimeSlots(data, events) {
             typeof slot.target !== 'string' || !slot.target.trim() ||
             !isValidDate(slot.startDate) || !isValidDate(slot.endDate) ||
             slot.endDate < slot.startDate) {
-            throw new Error(`Prime slot ${slotNumber} in prime-slots.json is invalid.`);
+            console.warn(`Prime slot ${slotNumber} in prime-slots.json is invalid; skipping it.`);
+            return null;
         }
 
         const targetExists = slot.type === 'event'
             ? events.some(event => String(event.id) === slot.target.trim())
             : events.some(event => event.venueName.trim().toLowerCase() === slot.target.trim().toLowerCase());
         if (!targetExists) {
-            throw new Error(`Prime slot ${slotNumber} in prime-slots.json targets an unknown ${slot.type}.`);
+            console.warn(`Prime slot ${slotNumber} in prime-slots.json targets an unknown ${slot.type}; skipping it.`);
+            return null;
         }
 
         return {
@@ -279,7 +283,7 @@ function parsePrimeSlots(data, events) {
             startDate: slot.startDate,
             endDate: slot.endDate
         };
-    });
+    }).filter(Boolean);
 }
 
 function parseEventsCsv(csv) {
@@ -380,7 +384,8 @@ function parseEventsCsv(csv) {
         else if (rawCategory.includes('kasi') || rawCategory.includes('tavern')) category = 'kasivibe';
         else if (rawCategory.includes('urban') || rawCategory.includes('lifestyle')) category = 'urban';
 
-        let id = Number(getVal('id'));
+        const rawId = getVal('id');
+        let id = /^\d+$/.test(rawId) ? Number(rawId) : 0;
         if (!id || !Number.isSafeInteger(id) || usedIds.has(id)) {
             id = generateEventHashId(`${title}-${date}-${venueName}`);
             while (usedIds.has(id)) id++;
@@ -394,7 +399,7 @@ function parseEventsCsv(csv) {
         // Ticket link: the "Ticket URL" column wins; otherwise detect a link in the description
         const csvTicketUrl = getVal('ticketUrl');
         const ticketMatch = description.match(/(https?:\/\/[^\s]+(?:quicket|qkt\.io|howler|computicket|webtickets|ticketpro|itickets|ticket)[^\s]*)/i);
-        const ticketUrl = /^https?:\/\//i.test(csvTicketUrl) ? csvTicketUrl : (ticketMatch ? ticketMatch[0] : null);
+        const ticketUrl = safeUrl(/^https?:\/\//i.test(csvTicketUrl) ? csvTicketUrl : (ticketMatch ? ticketMatch[0] : ''), '') || null;
 
         parsedEvents.push({
             id,
@@ -402,7 +407,7 @@ function parseEventsCsv(csv) {
             date,
             venueName,
             location,
-            flyer: flyer || 'https://ik.imagekit.io/vurvay/placeholder/IMG_9774.jpg',
+            flyer: safeUrl(flyer, 'https://ik.imagekit.io/vurvay/placeholder/IMG_9774.jpg'),
             description,
             category,
             categoryLabel: categoryLabels[category] || 'Other',
@@ -449,6 +454,19 @@ function escapeHtml(str) {
         '"': '&quot;',
         "'": '&#39;'
     })[c]);
+}
+
+// Only allow http(s) links (or same-site relative paths) into href/src attributes,
+// so a bad CSV/JSON value can never become a javascript: or data: URL.
+function safeUrl(url, fallback = '') {
+    const value = String(url || '').trim();
+    if (!value) return fallback;
+    try {
+        const parsed = new URL(value, window.location.href);
+        return ['http:', 'https:'].includes(parsed.protocol) ? value : fallback;
+    } catch {
+        return fallback;
+    }
 }
 
 function formatDate(dateString) {
@@ -580,7 +598,7 @@ function matchArea(event, areaKey) {
 
 function applyFilters() {
     const allEvents = window.allRawEvents || [];
-    const category = document.querySelector('.filter-btn.active:not(#filter-free)')?.dataset.filter || 'all';
+    const category = document.querySelector('.filter-btn.active[data-filter]')?.dataset.filter || 'all';
     const area = document.getElementById('area-filter')?.value || 'all';
     const dateRange = document.getElementById('date-filter')?.value || 'all';
     const freeOnly = document.getElementById('filter-free')?.dataset.free === 'true';
@@ -949,6 +967,13 @@ function downloadEventIcs(eventId) {
         .replace(/;/g, '\\;');
 
     const eventDate = event.date.replace(/-/g, '');
+    const [year, month, day] = event.date.split('-').map(Number);
+    const nextDay = new Date(Date.UTC(year, month - 1, day + 1)).toISOString().slice(0, 10).replace(/-/g, '');
+    const toIcsUtc = iso => new Date(iso).toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+    const hasTime = /^([01]\d|2[0-3]):([0-5]\d)$/.test(event.startTime || '');
+    const timing = hasTime
+        ? [`DTSTART:${toIcsUtc(`${event.date}T${event.startTime}:00+02:00`)}`, `DTEND:${toIcsUtc(`${event.date}T23:59:59+02:00`)}`]
+        : [`DTSTART;VALUE=DATE:${eventDate}`, `DTEND;VALUE=DATE:${nextDay}`];
     const icsContent = [
         'BEGIN:VCALENDAR',
         'VERSION:2.0',
@@ -957,8 +982,7 @@ function downloadEventIcs(eventId) {
         'BEGIN:VEVENT',
         `UID:${event.id}@ipluggq.com`,
         `DTSTAMP:${new Date().toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '')}`,
-        `DTSTART;VALUE=DATE:${eventDate}`,
-        `DTEND;VALUE=DATE:${eventDate}`,
+        ...timing,
         `SUMMARY:${escapeCalendarText(event.title)}`,
         `LOCATION:${escapeCalendarText(`${event.venueName}, ${event.location}, Gqeberha`)}`,
         `DESCRIPTION:${escapeCalendarText(event.description)}`,
@@ -1075,6 +1099,8 @@ function shareEvent(eventId, platform) {
 }
 
 function showShareMenu(eventId) {
+    eventId = Number(eventId);
+    if (!Number.isSafeInteger(eventId)) return;
     const existing = document.querySelector('.share-menu-overlay');
     if (existing) existing.remove();
 
@@ -1100,8 +1126,10 @@ function showShareMenu(eventId) {
 }
 
 function copyToClipboard(text) {
-    if (navigator.clipboard) {
-        navigator.clipboard.writeText(text);
+    if (navigator.clipboard?.writeText) {
+        navigator.clipboard.writeText(text).catch(() => {
+            window.prompt('Copy this link:', text);
+        });
     } else {
         const textarea = document.createElement('textarea');
         textarea.value = text;
@@ -1267,7 +1295,7 @@ function setupForm() {
         const whatsappUrl = `https://wa.me/27815294035?text=${encodeURIComponent(messageLines.join('\n'))}`;
         const statusEl = document.getElementById('form-status');
 
-        window.open(whatsappUrl, '_blank');
+        window.open(whatsappUrl, '_blank', 'noopener,noreferrer');
         if (statusEl) {
             statusEl.innerHTML = `<strong>WhatsApp opened!</strong> Review your details in WhatsApp and tap <em>Send</em>. If you have the flyer image, please attach it directly in the chat.`;
         }
@@ -1280,8 +1308,14 @@ function setupForm() {
 // ==========================================
 function setupDeepLinking() {
     const params = new URLSearchParams(window.location.search);
+    const query = params.get('q');
+    const searchInput = document.getElementById('event-search');
+    if (query && searchInput) {
+        searchInput.value = query.slice(0, 100);
+    }
+
     const eventId = params.get('event');
-    if (!eventId) return;
+    if (!eventId || !/^\d+$/.test(eventId)) return;
 
     let attempts = 0;
     const interval = setInterval(() => {
@@ -1300,49 +1334,6 @@ function setupDeepLinking() {
         if (attempts > 20) clearInterval(interval);
     }, 250);
 }
-
-// ==========================================
-// SCHEMA.ORG STRUCTURED DATA
-// ==========================================
-function injectSchemaStructuredData(events) {
-    const upcoming = events.filter(e => !isEventPassed(e.date)).slice(0, 20);
-    if (!upcoming.length) return;
-
-    const schemaData = {
-        '@context': 'https://schema.org',
-        '@graph': upcoming.map(event => ({
-            '@type': 'Event',
-            'name': event.title,
-            'startDate': `${event.date}T18:00:00+02:00`,
-            'endDate': `${event.date}T23:59:59+02:00`,
-            'eventStatus': 'https://schema.org/EventScheduled',
-            'eventAttendanceMode': 'https://schema.org/OfflineEventAttendanceMode',
-            'location': {
-                '@type': 'Place',
-                'name': event.venueName,
-                'address': {
-                    '@type': 'PostalAddress',
-                    'addressLocality': 'Gqeberha',
-                    'addressRegion': 'Eastern Cape',
-                    'addressCountry': 'ZA'
-                }
-            },
-            'image': [event.flyer],
-            'description': event.description,
-            'organizer': {
-                '@type': 'Organization',
-                'name': 'iPlug GQ',
-                'url': 'https://ipluggq.com'
-            }
-        }))
-    };
-
-    const script = document.createElement('script');
-    script.type = 'application/ld+json';
-    script.textContent = JSON.stringify(schemaData);
-    document.head.appendChild(script);
-}
-
 
 // ==========================================
 // TICKETS
@@ -1435,7 +1426,12 @@ function closeTicketModal() {
     document.body.classList.remove('ticket-modal-open');
 }
 
-document.addEventListener('keydown', e => { if (e.key === 'Escape') closeTicketModal(); });
+document.addEventListener('keydown', e => {
+    if (e.key !== 'Escape') return;
+    closeTicketModal();
+    document.querySelector('.share-menu-overlay')?.remove();
+    document.querySelector('.reminder-modal-overlay')?.remove();
+});
 
 document.addEventListener('click', e => {
     const link = e.target.closest('a[data-ticket-event-id]');

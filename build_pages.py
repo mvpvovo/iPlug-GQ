@@ -200,7 +200,9 @@ footer{color:var(--m);font-size:.85rem;border-top:1px solid var(--l);margin-top:
 def page(title, desc, canonical, body, og_image=DEFAULT_IMG, jsonld=None, og_type="website", robots="index,follow"):
     ld = ""
     if jsonld:
-        ld = f'<script type="application/ld+json">{json.dumps(jsonld, ensure_ascii=False)}</script>'
+        # Escape "<" so text like "</script>" in an event description can't break out of the tag
+        ld_json = json.dumps(jsonld, ensure_ascii=False).replace("<", "\\u003c")
+        ld = f'<script type="application/ld+json">{ld_json}</script>'
     return f"""<!DOCTYPE html>
 <html lang="en-ZA">
 <head>

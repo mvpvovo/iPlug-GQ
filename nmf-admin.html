@@ -264,40 +264,23 @@
         }
         .form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--primary); }
 
-        /* Login Screen */
-        #login-screen {
-            max-width: 420px;
-            margin: 100px auto;
+        .local-tool-note {
             background: var(--surface);
-            border: 1px solid var(--line-light);
-            border-radius: 16px;
-            padding: 36px;
-            text-align: center;
-            box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+            border: 1px dashed var(--line-light);
+            border-radius: 12px;
+            padding: 14px 18px;
+            margin-bottom: 24px;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            line-height: 1.5;
         }
-        #login-screen img { height: 50px; margin-bottom: 16px; }
-        #login-screen h2 { font-family: 'Space Grotesk', sans-serif; font-size: 1.3rem; margin-bottom: 8px; }
-        #login-screen p { color: var(--text-muted); font-size: 0.85rem; margin-bottom: 20px; }
+        .local-tool-note strong { color: var(--text, #fff); }
     </style>
 </head>
 <body>
 
-    <!-- Simple Authentication Overlay -->
-    <div id="login-screen">
-        <img src="https://ik.imagekit.io/vurvay/iPlug%20GQ%20logo1.png?tr=h-64,f-auto" alt="iPlug GQ">
-        <h2>Administrator Login</h2>
-        <p>New Music Friday Curation Desk</p>
-        <div class="form-group">
-            <input type="password" id="admin-pass" placeholder="Enter Admin Passcode" onkeydown="if(event.key==='Enter') verifyLogin()">
-        </div>
-        <button class="btn" style="width:100%; justify-content:center;" onclick="verifyLogin()">
-            <i class="fas fa-lock-open"></i> Unlock Dashboard
-        </button>
-        <p id="login-err" style="color:var(--status-rejected); font-size:0.8rem; margin-top:12px; display:none;">Incorrect passcode. Try again.</p>
-    </div>
-
     <!-- Main Dashboard Container -->
-    <div class="container" id="admin-dashboard" style="display:none;">
+    <div class="container" id="admin-dashboard">
         <header>
             <div class="header-title">
                 <img src="https://ik.imagekit.io/vurvay/iPlug%20GQ%20logo1.png?tr=h-64,f-auto" alt="iPlug GQ Logo">
@@ -314,6 +297,13 @@
                 <button class="btn" style="background:#2ecc71; color:#fff;" onclick="exportJsonFile()"><i class="fas fa-download"></i> Save & Export JSON</button>
             </div>
         </header>
+
+        <p class="local-tool-note" role="note">
+            <i class="fas fa-circle-info"></i>
+            <strong>Local editing tool.</strong> Changes here stay in this browser tab and are not saved to the site.
+            To publish, click <em>Save &amp; Export JSON</em>, replace <code>music-releases.json</code> in the project and commit it.
+            Public submissions arrive on WhatsApp, not here.
+        </p>
 
         <!-- Stats -->
         <div class="stats-grid">
@@ -507,21 +497,10 @@
     </div>
 
     <script>
-        // Default passcode: ipluggq2026
-        const AUTH_HASH = "ipluggq2026";
         let releasesData = [];
         let activeStatus = 'all';
 
-        function verifyLogin() {
-            const val = document.getElementById('admin-pass').value;
-            if (val === AUTH_HASH) {
-                document.getElementById('login-screen').style.display = 'none';
-                document.getElementById('admin-dashboard').style.display = 'block';
-                loadInitialData();
-            } else {
-                document.getElementById('login-err').style.display = 'block';
-            }
-        }
+        document.addEventListener('DOMContentLoaded', loadInitialData);
 
         async function loadInitialData() {
             try {
@@ -591,25 +570,25 @@
             tbody.innerHTML = filtered.map(r => `
                 <tr>
                     <td>
-                        <img class="art-thumb" src="${r.coverArt || 'https://ik.imagekit.io/vurvay/placeholder/IMG_9774.jpg?tr=w-80,h-80'}" alt="" onerror="this.src='https://ik.imagekit.io/vurvay/placeholder/IMG_9774.jpg?tr=w-80,h-80'">
+                        <img class="art-thumb" src="${escapeHtml(r.coverArt || 'https://ik.imagekit.io/vurvay/placeholder/IMG_9774.jpg?tr=w-80,h-80')}" alt="" onerror="this.src='https://ik.imagekit.io/vurvay/placeholder/IMG_9774.jpg?tr=w-80,h-80'">
                     </td>
                     <td>
                         <strong>${escapeHtml(r.title)}</strong>
                         ${r.featuredArtists ? `<br><small style="color:var(--text-dim);">${escapeHtml(r.featuredArtists)}</small>` : ''}
                     </td>
                     <td>${escapeHtml(r.artistName)}</td>
-                    <td><span style="color:var(--primary); font-size:0.78rem; text-transform:uppercase; font-weight:700;">${r.genre || 'Other'}</span></td>
-                    <td><small style="text-transform:uppercase; color:var(--text-muted);">${r.releaseType || 'Single'}</small></td>
-                    <td>${r.releaseDate || ''}</td>
-                    <td><span class="badge badge-${r.status || 'pending'}">${r.status || 'pending'}</span></td>
+                    <td><span style="color:var(--primary); font-size:0.78rem; text-transform:uppercase; font-weight:700;">${escapeHtml(r.genre || 'Other')}</span></td>
+                    <td><small style="text-transform:uppercase; color:var(--text-muted);">${escapeHtml(r.releaseType || 'Single')}</small></td>
+                    <td>${escapeHtml(r.releaseDate || '')}</td>
+                    <td><span class="badge badge-${escapeHtml(r.status || 'pending')}">${escapeHtml(r.status || 'pending')}</span></td>
                     <td style="text-align:center;">${r.featured ? '⭐' : '—'}</td>
                     <td style="text-align:right;">
                         <div class="action-btns" style="justify-content:flex-end;">
                             ${r.status !== 'published' ? `
-                                <button class="btn-icon" style="color:var(--status-published);" title="Approve & Publish" onclick="quickPublish('${r.id}')"><i class="fas fa-check"></i></button>
+                                <button class="btn-icon" style="color:var(--status-published);" title="Approve & Publish" onclick="quickPublish(${escapeHtml(JSON.stringify(r.id))})"><i class="fas fa-check"></i></button>
                             ` : ''}
-                            <button class="btn-icon" title="Edit" onclick="openEditModal('${r.id}')"><i class="fas fa-pen"></i></button>
-                            <button class="btn-icon del" title="Delete" onclick="deleteRelease('${r.id}')"><i class="fas fa-trash"></i></button>
+                            <button class="btn-icon" title="Edit" onclick="openEditModal(${escapeHtml(JSON.stringify(r.id))})"><i class="fas fa-pen"></i></button>
+                            <button class="btn-icon del" title="Delete" onclick="deleteRelease(${escapeHtml(JSON.stringify(r.id))})"><i class="fas fa-trash"></i></button>
                         </div>
                     </td>
                 </tr>
@@ -750,7 +729,7 @@
         }
 
         function escapeHtml(str) {
-            return String(str ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+            return String(str ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
         }
     </script>
 </body>
