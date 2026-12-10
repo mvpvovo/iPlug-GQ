@@ -37,6 +37,10 @@ Website: [https://ipluggq.com](https://ipluggq.com)
 4. Export or download the **Events** sheet as a standard CSV file named `events.csv`.
 5. Commit and push `events.csv` to GitHub. The live site at `ipluggq.com` automatically loads and renders the updated list.
 
+## Event Scout (Instagram drafts)
+
+The scout reads recent posts from the venue Instagram accounts in `tools/scout-venues.csv` (Mon, Wed and Fri mornings) and saves likely events as drafts. Review them at `/event-scout.html`, approve the ones you want, then download the updated `events.csv` and commit it. Nothing goes live automatically. One-time setup: see [SCOUT_SETUP.md](SCOUT_SETUP.md).
+
 ## Prime Slots for Featured Events and Venues
 
 Prime placements appear in a clearly labeled **Featured events** section above regular listings and carry a **Sponsored** badge. They are manually managed; the site does not collect payments or automatically book placements.
@@ -63,6 +67,9 @@ Featured events remain visible outside the selected date range, but still respec
 - `manifest.json` – Web app manifest configuration
 - `CNAME` – Custom domain configuration (`ipluggq.com`)
 - `sitemap.xml` – Search engine sitemap
+- `event-scout.html` – Review page for Instagram event drafts (local tool, not indexed)
+- `tools/event_scout.py`, `tools/scout-venues.csv` – Instagram event scout and the accounts it checks
+- `scout/drafts.json`, `images/flyers/scout/` – Scout output (written by the Event scout workflow)
 
 ---
 

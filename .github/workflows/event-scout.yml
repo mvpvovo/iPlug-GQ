@@ -1,0 +1,35 @@
+# Reads recent posts from venue Instagram accounts (tools/scout-venues.csv) and saves
+# likely events as drafts in scout/drafts.json, with their flyers in images/flyers/scout/.
+# Nothing is published: review the drafts on /event-scout.html and commit events.csv yourself.
+# Needs the repository secrets IG_ACCESS_TOKEN and IG_USER_ID (see SCOUT_SETUP.md).
+name: Event scout
+on:
+  schedule:
+    - cron: "0 5 * * 1,3,5"   # Mon, Wed, Fri at 07:00 SAST
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: build-pages          # same group as the page builder so their commits never collide
+  cancel-in-progress: false
+jobs:
+  scout:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: Scout Instagram for events
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GRAPH_API_VERSION: ${{ vars.GRAPH_API_VERSION }}
+        run: TZ=Africa/Johannesburg python3 tools/event_scout.py
+      - name: Commit drafts
+        run: |
+          git config user.name "iplug-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A scout images/flyers/scout
+          git diff --cached --quiet || git commit -m "Event scout drafts $(TZ=Africa/Johannesburg date +%F)"
+          git pull --rebase --quiet origin main || true
+          git push

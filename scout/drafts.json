@@ -1,0 +1,10 @@
+{
+ "generatedAt": "2026-12-10T18:29+02:00",
+ "status": {
+  "ok": false,
+  "message": "Instagram isn't connected yet: add IG_ACCESS_TOKEN and IG_USER_ID (see SCOUT_SETUP.md).",
+  "checked": [],
+  "skipped": []
+ },
+ "drafts": []
+}

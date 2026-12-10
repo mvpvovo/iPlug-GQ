@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iPlug GQ – Event Scout Review</title>
+    <meta name="robots" content="noindex, nofollow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary: #f5ff58;
+            --secondary: #ff6b4a;
+            --dark: #0e0f0c;
+            --surface: #191a17;
+            --surface-card: #20211d;
+            --text: #f7f7f2;
+            --text-muted: #a6a89c;
+            --text-dim: #797b71;
+            --line: rgba(255, 255, 255, 0.08);
+            --line-light: rgba(255, 255, 255, 0.14);
+            --ok: #2ecc71;
+            --warn: #f39c12;
+            --bad: #e74c3c;
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { background: var(--dark); color: var(--text); font-family: 'DM Sans', sans-serif; line-height: 1.55; padding: 24px; }
+        .container { max-width: 1200px; margin: 0 auto; }
+        h1 { font-family: 'Space Grotesk', sans-serif; font-size: 1.5rem; letter-spacing: 0.5px; }
+        h1 span { color: var(--primary); }
+        header { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; padding-bottom: 18px; border-bottom: 1px solid var(--line); margin-bottom: 20px; }
+        .sub { color: var(--text-muted); font-size: 0.85rem; }
+        .btn { display: inline-flex; align-items: center; gap: 8px; border: none; border-radius: 8px; padding: 10px 16px; font: inherit; font-weight: 700; font-size: 0.85rem; cursor: pointer; background: var(--primary); color: #111; text-decoration: none; }
+        .btn:disabled { opacity: 0.4; cursor: not-allowed; }
+        .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--line-light); }
+        .btn-ok { background: var(--ok); color: #08240f; }
+        .btn-bad { background: transparent; color: var(--bad); border: 1px solid rgba(231, 76, 60, 0.5); }
+        .note, .status { background: var(--surface); border: 1px solid var(--line-light); border-radius: 12px; padding: 14px 18px; margin-bottom: 18px; font-size: 0.86rem; color: var(--text-muted); }
+        .note strong, .status strong { color: var(--text); }
+        .status.bad { border-color: rgba(231, 76, 60, 0.6); }
+        .status.bad strong { color: var(--bad); }
+        .status ul { margin: 6px 0 0 18px; }
+        .tabs { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 18px; }
+        .tab { background: var(--surface); border: 1px solid var(--line-light); color: var(--text-muted); border-radius: 999px; padding: 7px 14px; font: inherit; font-size: 0.82rem; font-weight: 600; cursor: pointer; }
+        .tab.active { background: var(--primary); color: #111; border-color: var(--primary); }
+        .export-bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; background: var(--surface-card); border: 1px dashed var(--primary); border-radius: 12px; padding: 14px 18px; margin-bottom: 22px; }
+        .grid { display: grid; gap: 18px; }
+        .card { display: grid; grid-template-columns: 220px 1fr; gap: 18px; background: var(--surface); border: 1px solid var(--line-light); border-radius: 14px; padding: 16px; }
+        .card.approved { border-color: var(--ok); }
+        .card.rejected { opacity: 0.55; }
+        .flyer { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; background: var(--surface-card); }
+        .no-flyer { display: grid; place-items: center; color: var(--text-dim); font-size: 0.8rem; text-align: center; padding: 10px; }
+        .meta { font-size: 0.78rem; color: var(--text-dim); margin-top: 8px; display: grid; gap: 4px; }
+        .meta a { color: var(--primary); }
+        .badges { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 10px; }
+        .badge { font-size: 0.72rem; font-weight: 700; border-radius: 999px; padding: 3px 10px; background: var(--surface-card); border: 1px solid var(--line-light); color: var(--text-muted); }
+        .badge.warn { color: var(--warn); border-color: rgba(243, 156, 18, 0.5); }
+        .badge.ok { color: var(--ok); border-color: rgba(46, 204, 113, 0.5); }
+        .fields { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+        .field { display: grid; gap: 4px; }
+        .field.w2 { grid-column: span 2; } .field.w3 { grid-column: span 3; } .field.w4 { grid-column: span 4; } .field.w6 { grid-column: span 6; }
+        label { font-size: 0.72rem; font-weight: 700; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.04em; }
+        input, select, textarea { width: 100%; background: var(--dark); color: var(--text); border: 1px solid var(--line-light); border-radius: 8px; padding: 8px 10px; font: inherit; font-size: 0.88rem; }
+        input:focus, select:focus, textarea:focus { outline: 2px solid var(--primary); outline-offset: 1px; }
+        input.invalid { border-color: var(--bad); }
+        textarea { min-height: 90px; resize: vertical; }
+        details { margin-top: 10px; font-size: 0.8rem; color: var(--text-muted); }
+        details pre { white-space: pre-wrap; font-family: inherit; margin-top: 6px; background: var(--dark); padding: 10px; border-radius: 8px; }
+        .actions { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+        .empty { text-align: center; color: var(--text-dim); padding: 50px 20px; background: var(--surface); border-radius: 14px; }
+        @media (max-width: 760px) {
+            body { padding: 14px; }
+            .card { grid-template-columns: 1fr; }
+            .flyer { max-width: 260px; }
+            .fields { grid-template-columns: 1fr 1fr; }
+            .field.w2, .field.w3, .field.w4, .field.w6 { grid-column: span 2; }
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+    <header>
+        <div>
+            <h1>EVENT SCOUT <span>REVIEW</span></h1>
+            <p class="sub" id="run-info">Loading drafts…</p>
+        </div>
+        <a class="btn btn-outline" href="./" target="_blank" rel="noopener"><i class="fas fa-arrow-up-right-from-square"></i> View site</a>
+    </header>
+
+    <p class="note" role="note">
+        <i class="fas fa-circle-info"></i>
+        <strong>How this works.</strong> The scout reads recent posts from the Instagram accounts in
+        <code>tools/scout-venues.csv</code> and lists anything that looks like an upcoming event. Check each draft
+        (the date especially), fix the details, then <em>Approve</em> or <em>Reject</em>. Your choices are kept in this browser.
+        When you're done, download the updated <code>events.csv</code>, replace the one in the project folder and commit it in GitHub Desktop.
+    </p>
+
+    <div id="status"></div>
+
+    <div class="export-bar">
+        <span id="export-summary">No drafts approved yet.</span>
+        <button class="btn btn-ok" id="export-btn" type="button" disabled><i class="fas fa-download"></i> Download updated events.csv</button>
+    </div>
+
+    <div class="tabs" role="tablist">
+        <button class="tab active" type="button" data-view="review">To review <span id="n-review"></span></button>
+        <button class="tab" type="button" data-view="approved">Approved <span id="n-approved"></span></button>
+        <button class="tab" type="button" data-view="rejected">Rejected <span id="n-rejected"></span></button>
+    </div>
+
+    <div class="grid" id="drafts"></div>
+</div>
+
+<script>
+    const STORE_KEY = 'iplug_scout_review';
+    const CATEGORIES = ['Night Club', 'Kasi Vibe', 'Urban Lifestyle', 'Other'];
+    let drafts = [];
+    let review = {};
+    let view = 'review';
+
+    const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+    const isFlyerPath = p => /^images\/flyers\/scout\/[A-Za-z0-9_-]+\.(?:jpg|png|webp)$/.test(p || '');
+    const isInstagramLink = u => /^https:\/\/(www\.)?instagram\.com\//.test(u || '');
+    const isWebLink = u => { try { return ['http:', 'https:'].includes(new URL(u).protocol); } catch { return false; } };
+    const isDate = d => /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(`${d}T00:00:00Z`));
+    const isTime = t => !t || t.toUpperCase() === 'TBA' || /^([01]\d|2[0-3]):[0-5]\d$/.test(t);
+
+    function loadReview() {
+        try { review = JSON.parse(localStorage.getItem(STORE_KEY)) || {}; } catch { review = {}; }
+    }
+    function saveReview() {
+        try { localStorage.setItem(STORE_KEY, JSON.stringify(review)); } catch {}
+    }
+
+    // The draft as edited by you, falling back to what the scout guessed
+    function current(d) {
+        const r = review[d.id] || {};
+        return {
+            title: r.title ?? d.title ?? '',
+            date: r.date ?? d.date ?? '',
+            startTime: r.startTime ?? d.startTime ?? '',
+            venue: r.venue ?? d.venue ?? '',
+            location: r.location ?? d.location ?? '',
+            category: r.category ?? d.category ?? 'Urban Lifestyle',
+            ticketUrl: r.ticketUrl ?? d.ticketUrl ?? '',
+            description: r.description ?? d.description ?? '',
+            status: r.status || 'review'
+        };
+    }
+
+    function problems(f) {
+        const list = [];
+        if (!f.title.trim()) list.push('title');
+        if (!isDate(f.date)) list.push('date');
+        if (!f.venue.trim()) list.push('venue');
+        if (!isTime(f.startTime.trim())) list.push('startTime');
+        if (f.ticketUrl.trim() && !isWebLink(f.ticketUrl.trim())) list.push('ticketUrl');
+        return list;
+    }
+
+    async function init() {
+        loadReview();
+        let data;
+        try {
+            const res = await fetch('scout/drafts.json', { cache: 'no-store' });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            data = await res.json();
+        } catch (e) {
+            document.getElementById('run-info').textContent = 'No scout results yet.';
+            document.getElementById('status').innerHTML = `<div class="status bad"><strong>Couldn't load scout/drafts.json.</strong> The scout hasn't run yet, or this page isn't being served from the project folder.</div>`;
+            render();
+            return;
+        }
+        drafts = Array.isArray(data.drafts) ? data.drafts : [];
+
+        // Forget choices for drafts the scout has dropped (approved and committed, or expired)
+        const ids = new Set(drafts.map(d => d.id));
+        Object.keys(review).forEach(id => { if (!ids.has(id)) delete review[id]; });
+        saveReview();
+
+        const when = data.generatedAt ? new Date(data.generatedAt) : null;
+        const st = data.status || {};
+        document.getElementById('run-info').textContent = when && !Number.isNaN(when.getTime())
+            ? `Last scout run: ${when.toLocaleString('en-ZA', { dateStyle: 'medium', timeStyle: 'short' })} · ${(st.checked || []).length} account(s) read`
+            : 'Last scout run: unknown';
+
+        let html = '';
+        if (st.ok === false) {
+            html += `<div class="status bad"><strong><i class="fas fa-triangle-exclamation"></i> The last scout run had a problem.</strong><br>${esc(st.message)}</div>`;
+        }
+        if ((st.skipped || []).length) {
+            html += `<div class="status"><strong>Accounts that couldn't be read:</strong><ul>${st.skipped.map(s => `<li>@${esc(s.handle)}: ${esc(s.reason)}</li>`).join('')}</ul></div>`;
+        }
+        document.getElementById('status').innerHTML = html;
+        render();
+    }
+
+    function render() {
+        const counts = { review: 0, approved: 0, rejected: 0 };
+        drafts.forEach(d => { counts[current(d).status]++; });
+        Object.entries(counts).forEach(([k, n]) => { document.getElementById(`n-${k}`).textContent = `(${n})`; });
+
+        const approvedReady = drafts.filter(d => current(d).status === 'approved' && !problems(current(d)).length).length;
+        document.getElementById('export-summary').textContent = counts.approved
+            ? `${counts.approved} approved${approvedReady < counts.approved ? `, ${counts.approved - approvedReady} still need fixing` : ''}. Download, replace events.csv in the project, then commit.`
+            : 'No drafts approved yet.';
+        document.getElementById('export-btn').disabled = !approvedReady || approvedReady < counts.approved;
+
+        const list = drafts.filter(d => current(d).status === view);
+        const box = document.getElementById('drafts');
+        if (!list.length) {
+            box.innerHTML = `<div class="empty"><i class="fas fa-inbox"></i><br>${view === 'review' ? 'Nothing new to review.' : `No ${view} drafts.`}</div>`;
+            return;
+        }
+        box.innerHTML = list.map(cardHtml).join('');
+    }
+
+    function cardHtml(d) {
+        const f = current(d);
+        const bad = new Set(problems(f));
+        const cls = f.status === 'approved' ? 'approved' : f.status === 'rejected' ? 'rejected' : '';
+        const flyer = isFlyerPath(d.flyer)
+            ? `<img class="flyer" src="${esc(d.flyer)}" alt="Flyer from @${esc(d.handle)}" loading="lazy">`
+            : `<div class="flyer no-flyer">No flyer saved.<br>Open the post to get it.</div>`;
+        const input = (key, label, width, attrs = '') => `
+            <div class="field ${width}">
+                <label for="${key}-${esc(d.id)}">${label}</label>
+                <input id="${key}-${esc(d.id)}" data-id="${esc(d.id)}" data-key="${key}" value="${esc(f[key])}" class="${bad.has(key) ? 'invalid' : ''}" ${attrs}>
+            </div>`;
+        return `
+        <article class="card ${cls}">
+            <div>
+                ${flyer}
+                <div class="meta">
+                    <span>@${esc(d.handle)} · posted ${esc(d.postedAt)}</span>
+                    ${isInstagramLink(d.permalink) ? `<a href="${esc(d.permalink)}" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i> Open the post</a>` : ''}
+                    ${(d.otherPosts || []).filter(isInstagramLink).map((link, i) => `<a href="${esc(link)}" target="_blank" rel="noopener noreferrer">Related post ${i + 1}</a>`).join('')}
+                </div>
+            </div>
+            <div>
+                <div class="badges">
+                    ${d.dateGuessed ? `<span class="badge warn"><i class="fas fa-calendar-xmark"></i> ${d.date ? `Date guessed from “${esc(d.dateText)}”` : 'No date found: check the flyer'}</span>` : `<span class="badge">Date from “${esc(d.dateText)}”</span>`}
+                    ${d.possibleDuplicate ? `<span class="badge warn"><i class="fas fa-clone"></i> Already listed? “${esc(d.possibleDuplicate)}”</span>` : ''}
+                    ${d.kind === 'promoter' ? `<span class="badge warn">Promoter account: fill in the venue</span>` : ''}
+                    ${d.free ? `<span class="badge ok">Free entry</span>` : ''}
+                </div>
+                <div class="fields">
+                    ${input('title', 'Event name', 'w4')}
+                    <div class="field w2">
+                        <label for="category-${esc(d.id)}">Category</label>
+                        <select id="category-${esc(d.id)}" data-id="${esc(d.id)}" data-key="category">
+                            ${CATEGORIES.map(c => `<option ${c === f.category ? 'selected' : ''}>${c}</option>`).join('')}
+                        </select>
+                    </div>
+                    ${input('date', 'Date', 'w2', 'type="date"')}
+                    ${input('startTime', 'Start time (HH:MM or TBA)', 'w2', 'placeholder="18:00"')}
+                    ${input('ticketUrl', 'Ticket link', 'w2', 'placeholder="https://…"')}
+                    ${input('venue', 'Venue', 'w3')}
+                    ${input('location', 'Venue location', 'w3')}
+                    <div class="field w6">
+                        <label for="description-${esc(d.id)}">Description</label>
+                        <textarea id="description-${esc(d.id)}" data-id="${esc(d.id)}" data-key="description">${esc(f.description)}</textarea>
+                    </div>
+                </div>
+                <details><summary>Original caption</summary><pre>${esc(d.caption)}</pre></details>
+                <div class="actions">
+                    ${f.status !== 'approved' ? `<button class="btn btn-ok" type="button" data-act="approved" data-id="${esc(d.id)}"><i class="fas fa-check"></i> Approve</button>` : ''}
+                    ${f.status !== 'rejected' ? `<button class="btn btn-bad" type="button" data-act="rejected" data-id="${esc(d.id)}"><i class="fas fa-xmark"></i> Reject</button>` : ''}
+                    ${f.status !== 'review' ? `<button class="btn btn-outline" type="button" data-act="review" data-id="${esc(d.id)}"><i class="fas fa-rotate-left"></i> Back to review</button>` : ''}
+                </div>
+            </div>
+        </article>`;
+    }
+
+    document.addEventListener('input', e => {
+        const el = e.target.closest('[data-key]');
+        if (!el) return;
+        const id = el.dataset.id;
+        review[id] = { ...(review[id] || {}), [el.dataset.key]: el.value };
+        saveReview();
+        if (el.tagName === 'INPUT') {
+            const d = drafts.find(x => x.id === id);
+            el.classList.toggle('invalid', problems(current(d)).includes(el.dataset.key));
+        }
+    });
+
+    document.addEventListener('click', e => {
+        const tab = e.target.closest('.tab');
+        if (tab) {
+            view = tab.dataset.view;
+            document.querySelectorAll('.tab').forEach(t => t.classList.toggle('active', t === tab));
+            render();
+            return;
+        }
+        const btn = e.target.closest('[data-act]');
+        if (!btn) return;
+        const d = drafts.find(x => x.id === btn.dataset.id);
+        if (!d) return;
+        if (btn.dataset.act === 'approved') {
+            const missing = problems(current(d));
+            if (missing.length) {
+                alert(`Fix these before approving: ${missing.join(', ')}`);
+                return;
+            }
+        }
+        review[d.id] = { ...(review[d.id] || {}), status: btn.dataset.act };
+        saveReview();
+        render();
+    });
+
+    // ------------------------------------------------------------ CSV export
+    function parseCsv(text) {
+        const rows = []; let row = []; let field = ''; let q = false;
+        for (let i = 0; i < text.length; i++) {
+            const c = text[i];
+            if (q) {
+                if (c === '"' && text[i + 1] === '"') { field += '"'; i++; }
+                else if (c === '"') q = false;
+                else field += c;
+            } else if (c === '"' && !field) q = true;
+            else if (c === ',') { row.push(field); field = ''; }
+            else if (c === '\n' || c === '\r') {
+                row.push(field); rows.push(row); row = []; field = '';
+                if (c === '\r' && text[i + 1] === '\n') i++;
+            } else field += c;
+        }
+        if (field || row.length) { row.push(field); rows.push(row); }
+        return rows;
+    }
+    const csvField = v => {
+        const s = String(v ?? '').replace(/\r?\n/g, ' ').trim();
+        return /^\d+$/.test(s) ? s : `"${s.replace(/"/g, '""')}"`;
+    };
+
+    document.getElementById('export-btn').addEventListener('click', async () => {
+        let text;
+        try {
+            const res = await fetch('events.csv', { cache: 'no-store' });
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            text = (await res.text()).replace(/^﻿/, '');
+        } catch (e) {
+            alert(`Couldn't load the current events.csv (${e.message}).`);
+            return;
+        }
+        const rows = parseCsv(text).filter(r => r.some(v => v.trim()));
+        const header = rows[0].map(h => h.trim());
+        const col = name => header.findIndex(h => h.toLowerCase() === name.toLowerCase());
+        let nextId = Math.max(0, ...rows.slice(1).map(r => Number(r[col('Event ID')]) || 0)) + 1;
+
+        // Skip anything already in events.csv (e.g. downloaded and committed earlier)
+        const nameCol = col('Event Name'), dateCol = col('Date');
+        const listed = new Set(rows.slice(1).map(r => `${(r[nameCol] || '').trim().toLowerCase()}|${(r[dateCol] || '').trim()}`));
+        const approved = drafts.filter(d => {
+            const f = current(d);
+            return f.status === 'approved' &&
+                !(isFlyerPath(d.flyer) && text.includes(d.flyer)) &&
+                !listed.has(`${f.title.trim().toLowerCase()}|${f.date}`);
+        });
+        if (!approved.length) {
+            alert('All approved drafts are already in events.csv.');
+            return;
+        }
+        const newLines = approved.map(d => {
+            const f = current(d);
+            const values = {
+                'Event ID': nextId++,
+                'Event Name': f.title,
+                'Date': f.date,
+                'Venue': f.venue,
+                'Venue Location': f.location || 'Gqeberha',
+                'Flyer Image URL': isFlyerPath(d.flyer) ? d.flyer : '',
+                'Event Description': f.description,
+                'Category': f.category,
+                'Ticket URL': f.ticketUrl,
+                'Start Time': f.startTime.toUpperCase() === 'TBA' ? 'TBA' : f.startTime
+            };
+            return header.map(h => csvField(values[h] ?? '')).join(',');
+        });
+
+        const output = '﻿' + text.replace(/\s*$/, '') + '\n' + newLines.join('\n') + '\n';
+        const url = URL.createObjectURL(new Blob([output], { type: 'text/csv;charset=utf-8' }));
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = 'events.csv';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+        alert(`events.csv downloaded with ${approved.length} new event(s).\n\nReplace events.csv in your iPlug-GQ folder with it, then commit and push in GitHub Desktop. The site and event pages update automatically.`);
+    });
+
+    init();
+</script>
+</body>
+</html>

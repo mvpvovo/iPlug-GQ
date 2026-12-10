@@ -85,8 +85,15 @@ class iPlugPWA {
 
     safeImageUrl(url) {
         const fallback = 'https://ik.imagekit.io/vurvay/placeholder/IMG_9774.jpg?tr=w-160,h-160,f-auto';
-        const value = String(url || '').trim();
-        if (!/^https:\/\//i.test(value)) return fallback;
+        let value;
+        try {
+            // Accept full https links and site-relative paths like images/flyers/x.jpg
+            const parsed = new URL(String(url || '').trim(), window.location.href);
+            if (!['https:', 'http:'].includes(parsed.protocol) || !String(url || '').trim()) return fallback;
+            value = parsed.href;
+        } catch {
+            return fallback;
+        }
         if (!value.includes('ik.imagekit.io') || value.includes('tr=')) return value;
         return `${value}${value.includes('?') ? '&' : '?'}tr=w-160,h-160,f-auto`;
     }
