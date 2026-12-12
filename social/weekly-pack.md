@@ -1,15 +1,19 @@
-# iPlug GQ – Weekly social pack (10–13 Dec)
+# iPlug GQ – Weekly social pack (11–13 Dec)
 
 Generated from events.csv. Copy, paste and post. Tag the venue and promoter in every post, because their reposts bring you new followers.
 
 ## 1. WhatsApp Channel / Status broadcast (post Wednesday 12:00)
 ```
-🔌 *iPlug GQ Weekly Drop*: 10–13 Dec
+🔌 *iPlug GQ Weekly Drop*: 11–13 Dec
 Gqeberha is outside 🌴🔥
 
 📅 *Fri 11 Dec*: Uitenhage Spin
 📍 Jubilee Hotel
 🔗 https://ipluggq.com/events/156-uitenhage-spin-jubilee-hotel.html
+
+📅 *Fri 11 Dec*: Lifestyle Friday with Azo De & DJ Scott
+📍 Iza Gqeberha
+🔗 https://ipluggq.com/events/162-lifestyle-friday-with-azo-de-and-dj-scott-iza-gqeberha.html
 
 📅 *Fri 11 Dec*: Feel Good Fridays with Pastor The DJ
 📍 Tiger's Milk Moffett on Main
@@ -59,7 +63,7 @@ Gqeberha is outside 🌴🔥
 📍 Oom Cola Gqalane's Tavern
 🔗 https://ipluggq.com/events/96-deep-house-meets-private-lounjos-oom-cola-gqalanes-tavern.html
 
-See all 13 gigs 👉 https://ipluggq.com/this-weekend.html
+See all 14 gigs 👉 https://ipluggq.com/this-weekend.html
 Forward this to your squad 🙌🏾
 ```
 
@@ -67,11 +71,12 @@ Forward this to your squad 🙌🏾
 
 Slide 1: cover graphic "THIS WEEKEND IN GQ" plus the date. Slides 2–10: one flyer per slide (start with the free events and the Sponsored pick).
 ```
-This weekend in GQ 🔌 10–13 Dec
+This weekend in GQ 🔌 11–13 Dec
 
-13 gigs, 5 free entry. Swipe and tag who you're pulling up with 👀
+14 gigs, 5 free entry. Swipe and tag who you're pulling up with 👀
 
 ▪️ Fri 11 Dec: Uitenhage Spin @ Jubilee Hotel
+▪️ Fri 11 Dec: Lifestyle Friday with Azo De & DJ Scott @ Iza Gqeberha
 ▪️ Fri 11 Dec: Feel Good Fridays with Pastor The DJ @ Tiger's Milk Moffett on Main
 ▪️ Sat 12 Dec: Summer Holiday at Kwa Mzekezeke @ Kwa Mzekezeke Lounge
 ▪️ Sat 12 Dec: Chiefs vs Pirates Final: Screening & After Party @ Tiger's Milk Moffett on Main
@@ -79,7 +84,6 @@ This weekend in GQ 🔌 10–13 Dec
 ▪️ Sat 12 Dec: All White Party: Youth Endalal @ Kwa Jeya Lounge
 ▪️ Sat 12 Dec: All White: Singalongs with Beats @ Jubilee Hotel
 ▪️ Sat 12 Dec: iThanga Out Saturday @ Siqalo Tavern
-▪️ Sun 13 Dec: Soulful Sunday with Thabzito @ Monde's Lifestyle
 
 Full guide + directions: link in bio (ipluggq.com/this-weekend)
 
@@ -91,11 +95,11 @@ Full guide + directions: link in bio (ipluggq.com/this-weekend)
 HOOK (0–2s, text on screen): "POV: you live in GQ and have no plans this weekend 😩"
 BEAT DROP → quick cuts of 4–6 flyers (1.5s each) with a text overlay of day + venue
   • Fri 11 Dec | Uitenhage Spin | Jubilee Hotel
+  • Fri 11 Dec | Lifestyle Friday with Azo De & DJ Scott | Iza Gqeberha
   • Fri 11 Dec | Feel Good Fridays with Pastor The DJ | Tiger's Milk Moffett on Main
   • Sat 12 Dec | Summer Holiday at Kwa Mzekezeke | Kwa Mzekezeke Lounge
   • Sat 12 Dec | Chiefs vs Pirates Final: Screening & After Party | Tiger's Milk Moffett on Main
   • Sat 12 Dec | Scroofisto Nabangani: Soweto Derby | Monde's Lifestyle
-  • Sat 12 Dec | All White Party: Youth Endalal | Kwa Jeya Lounge
 END CARD: "All the gigs → ipluggq.com 🔌 Follow for the weekly drop"
 Sound: whatever amapiano track is trending this week. Caption: "Which one are you pulling up to? 👇🏾"
 ```
@@ -103,6 +107,7 @@ Sound: whatever amapiano track is trending this week. Caption: "Which one are yo
 ## 4. X / Facebook groups (one post per event, Thu–Sat)
 ```
 Uitenhage Spin 📍 Jubilee Hotel · Fri 11 Dec. https://ipluggq.com/events/156-uitenhage-spin-jubilee-hotel.html #Gqeberha #iPlugGQ
+Lifestyle Friday with Azo De & DJ Scott 📍 Iza Gqeberha · Fri 11 Dec. https://ipluggq.com/events/162-lifestyle-friday-with-azo-de-and-dj-scott-iza-gqeberha.html #Gqeberha #iPlugGQ
 Feel Good Fridays with Pastor The DJ 📍 Tiger's Milk Moffett on Main · Fri 11 Dec. https://ipluggq.com/events/146-feel-good-fridays-with-pastor-the-dj-tigers-milk-moffett-on-main.html #Gqeberha #iPlugGQ
 Summer Holiday at Kwa Mzekezeke 📍 Kwa Mzekezeke Lounge · Sat 12 Dec. Free entry 🆓 https://ipluggq.com/events/157-summer-holiday-at-kwa-mzekezeke-kwa-mzekezeke-lounge.html #Gqeberha #iPlugGQ
 Chiefs vs Pirates Final: Screening & After Party 📍 Tiger's Milk Moffett on Main · Sat 12 Dec. https://ipluggq.com/events/147-chiefs-vs-pirates-final-screening-and-after-party-tigers-milk-moffett.html #Gqeberha #iPlugGQ
@@ -125,7 +130,7 @@ Hi 👋🏾 iPlug GQ here. Your event is live on Gqeberha's gig guide 🔥
 <EVENT LINK>
 Feel free to share it on your status and pages, because the page includes directions and a WhatsApp share button. We list future events for free. Just send us the flyer every week 🙌🏾
 ```
-Venues this week: Jimmy's Lounge, Jubilee Hotel, Kwa Jeya Lounge, Kwa Mzekezeke Lounge, Monde's Lifestyle, Oom Cola Gqalane's Tavern, Rooftop Garden Bar, Siqalo Tavern, The Gallery on Produce, Tiger's Milk Moffett on Main
+Venues this week: Iza Gqeberha, Jimmy's Lounge, Jubilee Hotel, Kwa Jeya Lounge, Kwa Mzekezeke Lounge, Monde's Lifestyle, Oom Cola Gqalane's Tavern, Rooftop Garden Bar, Siqalo Tavern, The Gallery on Produce, Tiger's Milk Moffett on Main
 
 ## 6. Sell tickets with iPlug GQ (promoter network)
 
@@ -134,4 +139,4 @@ Send this to organisers who sell on Quicket. Once they add you, paste your uniqu
 Hi 👋🏾 iPlug GQ here. Your event is listed free on Gqeberha's gig guide 🔥
 Want us to sell tickets for you too? Add *iPlug GQ* to your Quicket promoter network (10% per ticket). We'll put a Get Tickets button on your listing and push it on our WhatsApp, IG and TikTok. You only pay on tickets we actually sell 🎟️🙌🏾
 ```
-Events not marked free and without a ticket link yet: Uitenhage Spin @ Jubilee Hotel, Feel Good Fridays with Pastor The DJ @ Tiger's Milk Moffett on Main, Chiefs vs Pirates Final: Screening & After Party @ Tiger's Milk Moffett on Main, Scroofisto Nabangani: Soweto Derby @ Monde's Lifestyle, All White Party: Youth Endalal @ Kwa Jeya Lounge, Paul Mtirara: The Chill Factor @ Jimmy's Lounge, One Tribe Experience: Dlala Thukzin @ The Gallery on Produce, Deep House Meets Private Lounjos @ Oom Cola Gqalane's Tavern
+Events not marked free and without a ticket link yet: Uitenhage Spin @ Jubilee Hotel, Lifestyle Friday with Azo De & DJ Scott @ Iza Gqeberha, Feel Good Fridays with Pastor The DJ @ Tiger's Milk Moffett on Main, Chiefs vs Pirates Final: Screening & After Party @ Tiger's Milk Moffett on Main, Scroofisto Nabangani: Soweto Derby @ Monde's Lifestyle, All White Party: Youth Endalal @ Kwa Jeya Lounge, Paul Mtirara: The Chill Factor @ Jimmy's Lounge, One Tribe Experience: Dlala Thukzin @ The Gallery on Produce, Deep House Meets Private Lounjos @ Oom Cola Gqalane's Tavern
