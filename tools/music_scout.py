@@ -2,197 +2,258 @@
 """
 iPlug GQ - New Music Friday scout
 =================================
-Fetches the latest Apple Music chart for South Africa and merges fresh
-tracks into music-releases.json, so the NMF page/social pack stays current.
+Finds songs released in the last few days and adds them to music-releases.json
+as this Friday's drop. Uses Apple's free public iTunes data (no API keys):
 
-Usage:
-    export SPOTIFY_CLIENT_ID=...
-    export SPOTIFY_CLIENT_SECRET=...
-    python3 tools/music_scout.py                # fetch + merge + write
-    python3 tools/music_scout.py --dry-run      # print candidates, don't write
+  1. Artist watchlist (tools/music-artists.csv): every artist's newest releases.
+  2. Apple Music South Africa charts (top songs + top albums): new entries in
+     South African genres (Amapiano, Afro House, Maskandi, ...).
 
-Spotify credentials: create a free app at https://developer.spotify.com/dashboard
-and expose them via env vars (or put them in agent_config.ini under [spotify]).
+Only tracks actually released inside the window are added, so old songs are
+never posted as "new". Runs every Friday on GitHub Actions (build-pages.yml).
+
+Usage (from the repo root):
+    python3 tools/music_scout.py                 # last 8 days, write
+    python3 tools/music_scout.py --days 21       # look further back
+    python3 tools/music_scout.py --dry-run       # show what would be added
 """
-import argparse, base64, json, os, re, sys, time, urllib.parse, urllib.request
-from datetime import datetime, timezone
+import argparse, csv, json, os, re, sys, time, urllib.parse, urllib.request
+from datetime import date, datetime, timedelta, timezone
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 FILE = os.path.join(ROOT, "music-releases.json")
-ITUNES_SEARCH = "https://itunes.apple.com/search?term={q}&country=za&entity=song&limit=5"
-TOKEN_URL = "https://accounts.spotify.com/api/token"
+ARTISTS = os.path.join(ROOT, "tools", "music-artists.csv")
+CHART_SONGS = "https://itunes.apple.com/za/rss/topsongs/limit=100/json"
+CHART_ALBUMS = "https://itunes.apple.com/za/rss/topalbums/limit=100/json"
+ARTIST_SEARCH = "https://itunes.apple.com/search?term={q}&country=za&entity=musicArtist&limit=5"
+ARTIST_SONGS = "https://itunes.apple.com/lookup?id={id}&country=za&entity=song&sort=recent&limit=30"
+LOOKUP = "https://itunes.apple.com/lookup?id={id}&country=za"
+ALBUM_TRACKS = "https://itunes.apple.com/lookup?id={id}&country=za&entity=song"
+KEEP = 300  # entries kept in music-releases.json (older ones stay in git history)
+
+# Chart entries are only taken in these (South African / African) genres;
+# watchlist artists are taken in any genre.
+SA_GENRES = ("amapiano", "afro house", "afro-house", "afro-pop", "afropop", "afrobeats",
+             "african", "kwaito", "maskandi", "gqom", "mbaqanga", "3-step", "south africa")
 
 
-def load_config():
-    cid = os.environ.get("SPOTIFY_CLIENT_ID")
-    csec = os.environ.get("SPOTIFY_CLIENT_SECRET")
-    if cid and csec:
-        return cid, csec
-    cfg = os.path.join(ROOT, "agent_config.ini")
-    if os.path.exists(cfg):
-        for line in open(cfg):
-            low = line.strip().lower()
-            if low.startswith("client_id") or low.startswith("spotify_client_id"):
-                cid = line.split("=", 1)[-1].strip()
-            if low.startswith("client_secret") or low.startswith("spotify_client_secret"):
-                csec = line.split("=", 1)[-1].strip()
-    return cid, csec
+def sast_today():
+    return (datetime.now(timezone.utc) + timedelta(hours=2)).date()
 
 
-def get_token(cid, csec):
-    creds = base64.b64encode(f"{cid}:{csec}".encode()).decode()
-    data = urllib.parse.urlencode({"grant_type": "client_credentials"}).encode()
-    req = urllib.request.Request(TOKEN_URL, data=data, headers={
-        "Authorization": f"Basic {creds}",
-        "Content-Type": "application/x-www-form-urlencoded",
-    })
-    with urllib.request.urlopen(req, timeout=20) as r:
-        return json.load(r)["access_token"]
+def friday_of_week(d):
+    """Friday on or before d (same rule as getFridayOfWeek in music-friday.js)."""
+    return d - timedelta(days=(d.weekday() - 4) % 7)
 
 
-def fetch_chart(token):
-    """Use Apple Music catalog (works without Extended Quota Mode, unlike Spotify playlists)."""
-    tracks = []
-    url = "https://api.music.apple.com/v1/catalog/za/albums?limit=10&sort=releaseDate&order=desc"
-    req = urllib.request.Request(url, headers={"Authorization": f"Bearer {token}"})
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            data = json.load(r)
-    except urllib.error.HTTPError as e:
-        if e.code == 401:  # token expired
-            token = get_token(load_config()[0], load_config()[1])
-            return fetch_chart(token)  # retry with new token
-        raise
-    for item in data.get("data", []):
-        album = item.get("attributes", {})
-        for track in album.get("tracks", []):
-            t = track.get("attributes", {})
-            if t.get("trackNumber", 1) <= 10 and t.get("releaseDate", ""):
-                tracks.append({
-                    "name": t["name"],
-                    "artists": [a["name"] for a in t.get("artists", [])],
-                    "releaseDate": t.get("releaseDate", ""),
-                    "previewUrl": t.get("url", ""),
-                    "coverArt": t.get("artwork", [{}])[0].get("url", "") if t.get("artwork") else ""
-                })
-    return tracks
+def get(url, tries=3):
+    for i in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "iPlugGQ-NMF/2.0"})
+            with urllib.request.urlopen(req, timeout=30) as r:
+                return json.load(r)
+        except Exception as e:  # iTunes rate-limits (403/429) when hit too fast
+            if i == tries - 1:
+                print(f"  ! {url[:90]}: {e}", file=sys.stderr)
+                return {}
+            time.sleep(10 * (i + 1))
 
 
-def itunes_lookup(spotify_track):
-    q = urllib.parse.quote(f"{spotify_track['artists'][0]['name']} {spotify_track['name']}")
-    try:
-        with urllib.request.urlopen(ITUNES_SEARCH.format(q=q), timeout=20) as r:
-            res = json.load(r)
-    except Exception:
-        return None, None
-    for t in res.get("results", []):
-        if t.get("trackName", "").lower().startswith(spotify_track["name"].lower()[:8]):
-            return t.get("previewUrl"), t.get("artworkUrl100", "").replace("100x100bb", "600x600bb")
-    return None, None
+def norm(s):
+    return re.sub(r"[^a-z0-9]", "", (s or "").lower())
 
 
 def slugify(text):
     s = re.sub(r"\s+", "-", str(text).lower())
     s = re.sub(r"[^a-z0-9\-]+", "", s)
-    s = re.sub(r"--+", "-", s)
-    return s.strip("-")
+    return re.sub(r"--+", "-", s).strip("-")
 
 
-def genre_from_spotify(genres):
-    joined = " ".join(genres).lower()
-    mapping = [
-        ("amapiano", "amapiano"), ("afro house", "afrohouse"), ("3-step", "threestep"),
-        ("deephouse", "deephouse"), ("hip hop", "hiphop"), ("gqom", "gqom"),
-        ("maskandi", "maskandi"), ("gospel", "gospel"), ("afro pop", "afropop"),
-        ("r&b", "rnb"), ("kwaito", "kwaito"),
-    ]
-    for key, val in mapping:
-        if key in joined:
+def map_genre(g):
+    g = (g or "").lower()
+    for key, val in [("amapiano", "amapiano"), ("3-step", "threestep"), ("afro house", "afrohouse"),
+                     ("afro-house", "afrohouse"), ("deep house", "deephouse"), ("gqom", "gqom"),
+                     ("maskandi", "maskandi"), ("kwaito", "kwaito"), ("gospel", "gospel"),
+                     ("christian", "gospel"), ("hip-hop", "hiphop"), ("rap", "hiphop"),
+                     ("r&b", "rnb"), ("soul", "rnb"), ("afro", "afropop"), ("african", "afropop"),
+                     ("house", "afrohouse"), ("dance", "amapiano")]:
+        if key in g:
             return val
     return "other"
 
 
-def build_entry(track, today):
-    artists = ", ".join(a["name"] for a in track.get("artists", []))
-    album = track.get("album", {}) or {}
-    release_date = (album.get("release_date") or today)[:10]
-    if len(release_date) == 4:
-        release_date = f"{release_date}-01-01"
-    elif len(release_date) == 7:
-        release_date = f"{release_date}-01"
-    preview, art = itunes_lookup(track)
-    cover = art or (album.get("images", [{}])[0].get("url") if album.get("images") else "")
-    spotify_url = track.get("external_urls", {}).get("spotify", "")
-    apple_url = ""
-    title = track["name"]
-    genre = genre_from_spotify((album.get("genres") or []) + (track.get("genres") or []))
-    entry = {
-        "id": slugify(f"{artists}-{title}"),
+def art(url, size=600):
+    return re.sub(r"/\d+x\d+bb\.(jpg|png)$", f"/{size}x{size}bb.jpg", url or "")
+
+
+# --------------------------------------------------------------------------- sources
+
+def load_watchlist():
+    if not os.path.exists(ARTISTS):
+        return []
+    with open(ARTISTS, newline="", encoding="utf-8") as f:
+        return [r for r in csv.DictReader(f) if (r.get("name") or "").strip()]
+
+
+def save_watchlist(rows):
+    with open(ARTISTS, "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=["name", "province", "itunes_id"])
+        w.writeheader()
+        for r in rows:
+            w.writerow({k: r.get(k, "") for k in ["name", "province", "itunes_id"]})
+
+
+def resolve_artist_id(name):
+    res = get(ARTIST_SEARCH.format(q=urllib.parse.quote(name)))
+    hits = [a for a in res.get("results", []) if norm(a.get("artistName")) == norm(name)]
+    hits.sort(key=lambda a: "primaryGenreName" not in a)  # real profiles have a genre
+    return str(hits[0]["artistId"]) if hits else ""
+
+
+def from_watchlist(since, until):
+    rows, changed, found = load_watchlist(), False, []
+    for r in rows:
+        if not r.get("itunes_id"):
+            r["itunes_id"] = resolve_artist_id(r["name"])
+            changed = changed or bool(r["itunes_id"])
+            time.sleep(3)
+            if not r["itunes_id"]:
+                print(f"  ? watchlist artist not found on Apple Music: {r['name']}")
+                continue
+        for t in get(ARTIST_SONGS.format(id=r["itunes_id"])).get("results", []):
+            if t.get("wrapperType") == "track" and since <= t.get("releaseDate", "")[:10] <= until:
+                # Province only when this artist leads the release (not just a feature)
+                if norm(t.get("artistName")).startswith(norm(r["name"])):
+                    t["_province"] = (r.get("province") or "").strip()
+                t["_source"] = "watchlist"
+                found.append(t)
+        time.sleep(3)  # iTunes allows ~20 calls a minute
+    if changed:
+        save_watchlist(rows)
+    return found
+
+
+def from_charts(since, until):
+    found = []
+    for url, kind in [(CHART_SONGS, "song"), (CHART_ALBUMS, "album")]:
+        entries = get(url).get("feed", {}).get("entry", [])
+        for rank, e in enumerate(entries, 1):
+            rel = e.get("im:releaseDate", {}).get("label", "")[:10]
+            genre = e.get("category", {}).get("attributes", {}).get("label", "")
+            if not (since <= rel <= until) or not any(g in genre.lower() for g in SA_GENRES):
+                continue
+            item_id = e.get("id", {}).get("attributes", {}).get("im:id")
+            # Look the item up to get the same fields as the watchlist source
+            lookup = ALBUM_TRACKS if kind == "album" else LOOKUP
+            tracks = [t for t in get(lookup.format(id=item_id)).get("results", [])
+                      if t.get("wrapperType") == "track"]
+            time.sleep(3)
+            if tracks:
+                t = tracks[0]
+                t["_source"], t["_rank"] = "chart", rank
+                found.append(t)
+    return found
+
+
+# --------------------------------------------------------------------------- entries
+
+def to_entry(t, publish_date, now_iso):
+    """One entry per single/EP/album (collection), in music-releases.json's format."""
+    coll = t.get("collectionName") or t.get("trackName", "")
+    count = t.get("trackCount") or 1
+    if coll.endswith(" - Single") or count <= 3:
+        rtype, title = "single", t.get("trackName") or re.sub(r" - Single$", "", coll)
+    elif coll.endswith(" - EP") or count <= 7:
+        rtype, title = "ep", re.sub(r" - EP$", "", coll)
+    else:
+        rtype, title = "album", coll
+    artist = t.get("artistName", "")
+    rel = t.get("releaseDate", "")[:10]
+    q = urllib.parse.quote(f"{artist} {title}")
+    kind = {"single": "single", "ep": "EP", "album": "album"}[rtype]
+    return {
+        "id": slugify(f"{artist}-{title}")[:90],
         "status": "published",
         "featured": False,
-        "releaseType": "single",
+        "releaseType": rtype,
         "title": title,
-        "artistName": artists,
+        "artistName": artist,
         "featuredArtists": "",
-        "genre": genre,
-        "releaseDate": release_date,
-        "publishDate": today,
-        "coverArt": cover,
-        "description": f"Released {release_date[:4]}: {title} by {artists}.",
-        "province": "",
-        "recordLabel": (album.get("label") or ""),
+        "genre": map_genre(t.get("primaryGenreName")),
+        "releaseDate": rel,
+        "publishDate": publish_date,
+        "coverArt": art(t.get("artworkUrl100")),
+        "description": f"New {kind} from {artist}, out {datetime.strptime(rel, '%Y-%m-%d').strftime('%-d %B %Y')}.",
+        "province": t.get("_province", ""),
+        "recordLabel": "",
         "links": {
-            "spotify": spotify_url or f"https://open.spotify.com/search/{urllib.parse.quote(artists + ' ' + title)}",
-            "apple": apple_url,
-            "youtube": f"https://www.youtube.com/results?search_query={urllib.parse.quote(artists + ' ' + title)}",
+            "spotify": f"https://open.spotify.com/search/{q}",
+            "apple": (t.get("collectionViewUrl") if rtype != "single" else t.get("trackViewUrl")) or "",
+            "youtube": f"https://www.youtube.com/results?search_query={q}",
             "soundcloud": "",
             "other": "",
         },
-        "submittedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
-        "approvedAt": datetime.now(timezone.utc).isoformat().replace("+00:00", "Z"),
-        "previewUrl": preview or "",
+        "submittedAt": now_iso,
+        "approvedAt": now_iso,
+        "previewUrl": t.get("previewUrl", ""),
+        "source": "scout",
     }
-    return entry
 
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--days", type=int, default=8, help="how far back to look (default 8)")
+    ap.add_argument("--limit", type=int, default=20, help="max new releases per run")
     ap.add_argument("--dry-run", action="store_true")
-    ap.add_argument("--limit", type=int, default=12)
     a = ap.parse_args()
 
-    cid, csec = load_config()
-    if not cid or not csec:
-        print("ERROR: set SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET (env or agent_config.ini)", file=sys.stderr)
-        sys.exit(1)
+    today = sast_today()
+    since, until = (today - timedelta(days=a.days)).isoformat(), today.isoformat()
+    publish = friday_of_week(today).isoformat()
+    now_iso = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    print(f"Scouting releases from {since} to {until} (publishing as Friday {publish})")
 
-    token = get_token(cid, csec)
-    tracks = fetch_chart(token)
-    print(f"Fetched {len(tracks)} tracks from Apple Music SA chart")
+    chart = from_charts(since, until)
+    print(f"  SA charts: {len(chart)} releases")
+    watch = from_watchlist(since, until)
+    print(f"  watchlist: {len(watch)} tracks")
+    candidates = chart + watch  # charts first so a charting release keeps its rank
 
-    today = datetime.now().strftime("%Y-%m-%d")
     data = json.load(open(FILE, encoding="utf-8"))
-    existing_keys = {(e.get("artistName", "").lower(), e.get("title", "").lower()) for e in data}
+    seen = {norm(e.get("artistName")) + "|" + norm(e.get("title")) for e in data}
+    seen_ids = {e.get("id") for e in data}
+    seen_coll = set()
 
-    new_entries = []
-    for t in tracks[:a.limit]:
-        key = (t["artists"][0]["name"].lower(), t["name"].lower())
-        if key in existing_keys:
+    new = []
+    for t in candidates:
+        coll = t.get("collectionId")
+        if coll in seen_coll:
             continue
-        entry = build_entry(t, today)
-        new_entries.append(entry)
-        existing_keys.add(key)
-        time.sleep(0.2)  # be polite to Apple Music / iTunes
+        e = to_entry(t, publish, now_iso)
+        key = norm(e["artistName"]) + "|" + norm(e["title"])
+        if key in seen or e["id"] in seen_ids:
+            continue
+        seen_coll.add(coll); seen.add(key); seen_ids.add(e["id"])
+        e["_rank"] = t.get("_rank", 999)
+        new.append(e)
 
-    print(f"New tracks to add: {len(new_entries)}")
-    for e in new_entries:
-        print(f"  + {e['artistName']} - {e['title']}")
+    # Charting releases first, then newest; the top 3 become this week's Editor's Picks
+    new.sort(key=lambda e: (e["_rank"], -int(e["releaseDate"].replace("-", ""))))
+    new = new[:a.limit]
+    for i, e in enumerate(new):
+        e["featured"] = i < 3
+        e.pop("_rank", None)
 
-    if a.dry_run:
+    print(f"New releases to add: {len(new)}")
+    for e in new:
+        print(f"  + {e['releaseDate']} [{e['releaseType']}/{e['genre']}] {e['artistName']} - {e['title']}")
+    if a.dry_run or not new:
         return
 
-    merged = new_entries + data
-    merged = merged[:30]  # cap to avoid unbounded growth
+    # Last week's Editor's Picks step aside for the new ones
+    for e in data:
+        e["featured"] = False
+    merged = (new + data)[:KEEP]
     with open(FILE, "w", encoding="utf-8") as f:
         json.dump(merged, f, indent=2, ensure_ascii=False)
         f.write("\n")

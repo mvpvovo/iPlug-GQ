@@ -1,7 +1,8 @@
 # Rebuilds event pages, area pages, this-weekend.html, sitemap.xml and the gig social pack
 # whenever events.csv changes, plus every day at 06:00 SAST so "this weekend" stays current.
-# Also builds the New Music Friday social pack (carousel images + captions) whenever
-# music-releases.json changes, and every Friday morning (for scheduled releases).
+# Every Friday morning it also scouts new releases (tools/music_scout.py) into music-releases.json
+# and builds the New Music Friday social pack (carousel images + captions); the pack is also
+# rebuilt whenever music-releases.json changes.
 name: Build SEO pages
 on:
   push:
@@ -23,6 +24,14 @@ jobs:
         with: { python-version: "3.12" }
       - name: Generate gig pages
         run: TZ=Africa/Johannesburg python3 build_pages.py
+      - name: Scout new music (Fridays)
+        run: |
+          # Adds songs released in the past week to music-releases.json as this Friday's drop
+          if [ "$GITHUB_EVENT_NAME" = "workflow_dispatch" ] || { [ "$GITHUB_EVENT_NAME" = "schedule" ] && [ "$(TZ=Africa/Johannesburg date +%u)" = "5" ]; }; then
+            python3 tools/music_scout.py || echo "::warning::Music scout failed"
+          else
+            echo "Not Friday: skipping music scout"
+          fi
       - name: Generate New Music Friday social pack
         run: |
           # On the daily schedule, only rebuild on Fridays (keeps the repo history tidy)
@@ -36,7 +45,7 @@ jobs:
         run: |
           git config user.name "iplug-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add events areas this-weekend.html sitemap.xml robots.txt social
+          git add events areas this-weekend.html sitemap.xml robots.txt social music-releases.json tools/music-artists.csv
           git diff --cached --quiet || git commit -m "Auto-build pages & social packs $(date +%F)"
           git pull --rebase --quiet origin main || true
           git push

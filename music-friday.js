@@ -209,7 +209,9 @@ function renderFeaturedReleases() {
     const featuredGrid = document.getElementById('nmf-featured-grid');
     if (!featuredGrid) return;
 
-    const featured = allReleases.filter(r => r.featured === true);
+    // Editor's Picks come from this week's drop only, so old picks don't linger
+    const featured = allReleases.filter(r => r.featured === true && !isThrowback(r) &&
+        getFridayOfWeek(r.publishDate || r.releaseDate) === latestWeek);
 
     if (featured.length === 0) {
         if (featuredSection) featuredSection.style.display = 'none';
