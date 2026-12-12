@@ -1,6 +1,6 @@
-# iPlug GQ: New Music Friday pack (20 November 2026)
+# iPlug GQ: New Music Friday pack (11 December 2026)
 
-Generated from music-releases.json. **6 new release(s)** this week, 2 from the Eastern Cape.
+Generated from music-releases.json. **20 new release(s)** this week, 0 from the Eastern Cape.
 
 **Images:** `social/nmf/latest/`. `slide-01.jpg` … are the Instagram carousel (post them in order). `story.jpg` is for your Instagram story and WhatsApp Status.
 
@@ -8,32 +8,88 @@ Tip: tag every artist in the carousel and send them the outreach message (sectio
 
 ## 1. WhatsApp Channel / broadcast (Friday 09:00)
 ```
-🎧 *NEW MUSIC FRIDAY*: 20 November 2026
-6 fresh drops from Mzansi 🔥
+🎧 *NEW MUSIC FRIDAY*: 11 December 2026
+20 fresh drops from Mzansi 🔥
 
-▶️ *EMBER (Intro)*: Dlala Thukzin & Zay Mkhize  (⭐ PICK)
-   Gqom · Album
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-dlala-thukzin-zay-mkhize-ember-intro
+▶️ *Ataraxia*: Babalwa M & Stixx  (⭐ PICK)
+   Afro-pop · Album
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-babalwa-m-stixx-ataraxia
 
-▶️ *Big Banker*: Heavy-K & Harmonize  (📍 EC)
-   3-Step · Single
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-heavy-k-harmonize-big-banker
+▶️ *Tsamaya Series 2*: Tumza D'Kota, Kabza De Small, El.Stephano & Jacksman  (⭐ PICK)
+   Amapiano · EP
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-tumza-dkota-kabza-de-small-elstephano-jacksman-tsamaya-series-2
 
-▶️ *Oluthando*: Heavy-K & Zimvo  (📍 EC)
-   3-Step · Single
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-heavy-k-zimvo-oluthando
+▶️ *THE ZULU AI*: LAFAM  (⭐ PICK)
+   Afro-pop · EP
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-lafam-the-zulu-ai
 
-▶️ *Iyalendezela*: Aubrey Qwana & SANNERE
+▶️ *Besithi Siyayidlalela (feat. Stakev)*: Kabza De Small, DJ Tira & Captain
+   Gqom · Single
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-kabza-de-small-dj-tira-captain-besithi-siyayidlalela-feat-stakev
+
+▶️ *WE WE WE (feat. Kabza De Small & DJ Maphorisa)*: Djy Vino, Xduppy & Kabelo Sings
+   Amapiano · Single
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-djy-vino-xduppy-kabelo-sings-we-we-we-feat-kabza-de-small-dj-maphorisa
+
+▶️ *NKULUNKULU (feat. Ceeka RSA)*: Tyler ICU, KLY & Khalil Harrison
+   Amapiano · Single
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-tyler-icu-kly-khalil-harrison-nkulunkulu-feat-ceeka-rsa
+
+▶️ *Hey Bruh (feat. 031choppa & Benzoo)*: Aries Cooper, Cheez kiddo, Xduppy & Optimist Music ZA
+   Amapiano · Single
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-aries-cooper-cheez-kiddo-xduppy-optimist-music-za-hey-bruh-feat-031choppa-benzoo
+
+▶️ *Hamba No Baby*: Al Xapo, Xduppy, Optimist Music ZA & Sleazy
+   Amapiano · Single
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-al-xapo-xduppy-optimist-music-za-sleazy-hamba-no-baby
+
+▶️ *Usunami*: Nate, Aubrey Qwana & Sastii
    Afro-pop · Single
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-aubrey-qwana-sannere-iyalendezela
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-nate-aubrey-qwana-sastii-usunami
 
-▶️ *2 Spin Jikeleza*: Focalistic, Uncle Waffles & ShaunMusiq
-   Amapiano · Single
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-focalistic-uncle-waffles-shaunmusiq-2-spin-jikeleza
+▶️ *MonoState Mix Crate 003: Mt Axel, 3 A.M. Session (DJ Mix)*: Monique Bingham & Da Capo
+   Afro House · Album
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-monique-bingham-da-capo-monostate-mix-crate-003-mt-axel-3-am-session-dj-mix
 
-▶️ *Ex Yakho*: Mr Maker, Tycoon & Kelvin Momo
+▶️ *Sounds Of The Sun (Vol. 1)*: Sun-El Musician & Linos Rosetta
+   Afro House · EP
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-sun-el-musician-linos-rosetta-sounds-of-the-sun-vol-1
+
+▶️ *Shakira*: Gemini Major & Nasty C
+   Afro-pop · Single
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-gemini-major-nasty-c-shakira
+
+▶️ *Matured Sounds*: Kabza De Small, Lerumo & PaRkz_The Dj
+   Amapiano · EP
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-kabza-de-small-lerumo-parkz_the-dj-matured-sounds
+
+▶️ *Staan & Kyk*: Mas Musiq & Scotts Maphuma
+   Amapiano · EP
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-mas-musiq-scotts-maphuma-staan-kyk
+
+▶️ *The Ghetto Wave*: Vigro Deep, Tycoon & Freddy K
+   Amapiano · EP
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-vigro-deep-tycoon-freddy-k-the-ghetto-wave
+
+▶️ *Believer (Sun-El Musician, Drega & Kenza Remix)*: Lira, Sun-El Musician, Drega & Kenza
    Amapiano · Single
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-mr-maker-tycoon-kelvin-momo-ex-yakho
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-lira-sun-el-musician-drega-kenza-believer-sun-el-musician-drega-kenza-remix
+
+▶️ *Paradise*: Maero, Steamzy_da_kid & DJ 2K
+   Amapiano · EP
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-maero-steamzy_da_kid-dj-2k-paradise
+
+▶️ *Roots and Routes*: Mlooda
+   Amapiano · Album
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-mlooda-roots-and-routes
+
+▶️ *Malandza Mbilu*: J JOHN & Sjava
+   Afro-pop · Album
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-j-john-sjava-malandza-mbilu
+
+▶️ *Bethii Bethii (Piano Remix) [feat. Anathii Deejay, Frostiano & El.Stephano]*: Bello B, Miya, Kabza De Small & Dladla Mshunqisi
+   Amapiano · Single
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-bello-b-miya-kabza-de-small-dladla-mshunqisi-bethii-bethii-piano-remix-feat-anat
 
 Preview every track in 30 seconds 👉 https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf
 Which one's on repeat this weekend? Reply 👇🏾
@@ -41,36 +97,39 @@ Which one's on repeat this weekend? Reply 👇🏾
 
 ## 2. Instagram carousel caption (Friday 12:00)
 ```
-NEW MUSIC FRIDAY 🎧 20 November 2026
+NEW MUSIC FRIDAY 🎧 11 December 2026
 
-6 new drops you need in your rotation this weekend. Swipe 👉🏾
+20 new drops you need in your rotation this weekend. Swipe 👉🏾
 
-2. EMBER (Intro): Dlala Thukzin & Zay Mkhize
-3. Big Banker: Heavy-K & Harmonize 📍EC
-4. Oluthando: Heavy-K & Zimvo 📍EC
-5. Iyalendezela: Aubrey Qwana & SANNERE
-6. 2 Spin Jikeleza: Focalistic, Uncle Waffles & ShaunMusiq
-7. Ex Yakho: Mr Maker, Tycoon & Kelvin Momo
+2. Ataraxia: Babalwa M & Stixx
+3. Tsamaya Series 2: Tumza D'Kota, Kabza De Small, El.Stephano & Jacksman
+4. THE ZULU AI: LAFAM
+5. Besithi Siyayidlalela (feat. Stakev): Kabza De Small, DJ Tira & Captain
+6. WE WE WE (feat. Kabza De Small & DJ Maphorisa): Djy Vino, Xduppy & Kabelo Sings
+7. NKULUNKULU (feat. Ceeka RSA): Tyler ICU, KLY & Khalil Harrison
+8. Hey Bruh (feat. 031choppa & Benzoo): Aries Cooper, Cheez kiddo, Xduppy & Optimist Music ZA
+9. Hamba No Baby: Al Xapo, Xduppy, Optimist Music ZA & Sleazy
+…plus 12 more on the site
 
 ▶️ Preview every track in 30 seconds: link in bio
 🎤 Artists: submit your music free on ipluggq.com/submit-music
 
 Drop a 🔥 on your favourite and tag who needs to hear it.
 
-#NewMusicFriday #NMF #SAMusic #Mzansi #Gqeberha #EasternCape #iPlugGQ #3Step #AfroPop #Amapiano #Gqom
+#NewMusicFriday #NMF #SAMusic #Mzansi #Gqeberha #EasternCape #iPlugGQ #AfroHouse #AfroPop #Amapiano #Gqom
 ```
-**Tag these artists on the slides:** Dlala Thukzin & Zay Mkhize, Heavy-K & Harmonize, Heavy-K & Zimvo, Aubrey Qwana & SANNERE, Focalistic, Uncle Waffles & ShaunMusiq, Mr Maker, Tycoon & Kelvin Momo
+**Tag these artists on the slides:** Babalwa M & Stixx, Tumza D'Kota, Kabza De Small, El.Stephano & Jacksman, LAFAM, Kabza De Small, DJ Tira & Captain, Djy Vino, Xduppy & Kabelo Sings, Tyler ICU, KLY & Khalil Harrison, Aries Cooper, Cheez kiddo, Xduppy & Optimist Music ZA, Al Xapo, Xduppy, Optimist Music ZA & Sleazy
 
 ## 3. Reels / TikTok script (15–30 s)
 ```
 HOOK (0–2s, text): "New music Friday in Mzansi. Which one wins? 👀"
 Use the 30-second preview from the site as the sound for each clip (screen-record ipluggq.com/music-friday while it plays),
 or film yourself reacting to each one. 3–4 s per track:
-  • EMBER (Intro): Dlala Thukzin & Zay Mkhize  [text overlay: Gqom]
-  • Big Banker: Heavy-K & Harmonize  [text overlay: 3-Step]
-  • Oluthando: Heavy-K & Zimvo  [text overlay: 3-Step]
-  • Iyalendezela: Aubrey Qwana & SANNERE  [text overlay: Afro-pop]
-  • 2 Spin Jikeleza: Focalistic, Uncle Waffles & ShaunMusiq  [text overlay: Amapiano]
+  • Ataraxia: Babalwa M & Stixx  [text overlay: Afro-pop]
+  • Tsamaya Series 2: Tumza D'Kota, Kabza De Small, El.Stephano & Jacksman  [text overlay: Amapiano]
+  • THE ZULU AI: LAFAM  [text overlay: Afro-pop]
+  • Besithi Siyayidlalela (feat. Stakev): Kabza De Small, DJ Tira & Captain  [text overlay: Gqom]
+  • WE WE WE (feat. Kabza De Small & DJ Maphorisa): Djy Vino, Xduppy & Kabelo Sings  [text overlay: Amapiano]
 END CARD: "Preview them all → ipluggq.com 🔌 Follow for every Friday drop"
 CAPTION: "Rate this week's drops 1–10 👇🏾 #NewMusicFriday #Amapiano #SAMusic #iPlugGQ"
 ```
@@ -78,17 +137,31 @@ CAPTION: "Rate this week's drops 1–10 👇🏾 #NewMusicFriday #Amapiano #SAMu
 ## 4. Instagram story / WhatsApp Status (post story.jpg)
 
 - Add a **link sticker** → `https://ipluggq.com/music-friday.html?utm_source=instagram_story&utm_medium=social&utm_campaign=nmf`
-- Add a **poll sticker**: "EMBER (Intro)" vs "Big Banker"
+- Add a **poll sticker**: "Ataraxia" vs "Tsamaya Series 2"
 - Second story: a **slider sticker** 🔥 on the Editor's Pick
 
 ## 5. X / Facebook (one per track, Fri–Sun)
 ```
-🎧 EMBER (Intro): Dlala Thukzin & Zay Mkhize. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-dlala-thukzin-zay-mkhize-ember-intro #NewMusicFriday #SAMusic
-🎧 Big Banker: Heavy-K & Harmonize. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-heavy-k-harmonize-big-banker #NewMusicFriday #SAMusic
-🎧 Oluthando: Heavy-K & Zimvo. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-heavy-k-zimvo-oluthando #NewMusicFriday #SAMusic
-🎧 Iyalendezela: Aubrey Qwana & SANNERE. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-aubrey-qwana-sannere-iyalendezela #NewMusicFriday #SAMusic
-🎧 2 Spin Jikeleza: Focalistic, Uncle Waffles & ShaunMusiq. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-focalistic-uncle-waffles-shaunmusiq-2-spin-jikeleza #NewMusicFriday #SAMusic
-🎧 Ex Yakho: Mr Maker, Tycoon & Kelvin Momo. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-mr-maker-tycoon-kelvin-momo-ex-yakho #NewMusicFriday #SAMusic
+🎧 Ataraxia: Babalwa M & Stixx. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-babalwa-m-stixx-ataraxia #NewMusicFriday #SAMusic
+🎧 Tsamaya Series 2: Tumza D'Kota, Kabza De Small, El.Stephano & Jacksman. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-tumza-dkota-kabza-de-small-elstephano-jacksman-tsamaya-series-2 #NewMusicFriday #SAMusic
+🎧 THE ZULU AI: LAFAM. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-lafam-the-zulu-ai #NewMusicFriday #SAMusic
+🎧 Besithi Siyayidlalela (feat. Stakev): Kabza De Small, DJ Tira & Captain. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-kabza-de-small-dj-tira-captain-besithi-siyayidlalela-feat-stakev #NewMusicFriday #SAMusic
+🎧 WE WE WE (feat. Kabza De Small & DJ Maphorisa): Djy Vino, Xduppy & Kabelo Sings. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-djy-vino-xduppy-kabelo-sings-we-we-we-feat-kabza-de-small-dj-maphorisa #NewMusicFriday #SAMusic
+🎧 NKULUNKULU (feat. Ceeka RSA): Tyler ICU, KLY & Khalil Harrison. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-tyler-icu-kly-khalil-harrison-nkulunkulu-feat-ceeka-rsa #NewMusicFriday #SAMusic
+🎧 Hey Bruh (feat. 031choppa & Benzoo): Aries Cooper, Cheez kiddo, Xduppy & Optimist Music ZA. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-aries-cooper-cheez-kiddo-xduppy-optimist-music-za-hey-bruh-feat-031choppa-benzoo #NewMusicFriday #SAMusic
+🎧 Hamba No Baby: Al Xapo, Xduppy, Optimist Music ZA & Sleazy. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-al-xapo-xduppy-optimist-music-za-sleazy-hamba-no-baby #NewMusicFriday #SAMusic
+🎧 Usunami: Nate, Aubrey Qwana & Sastii. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-nate-aubrey-qwana-sastii-usunami #NewMusicFriday #SAMusic
+🎧 MonoState Mix Crate 003: Mt Axel, 3 A.M. Session (DJ Mix): Monique Bingham & Da Capo. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-monique-bingham-da-capo-monostate-mix-crate-003-mt-axel-3-am-session-dj-mix #NewMusicFriday #SAMusic
+🎧 Sounds Of The Sun (Vol. 1): Sun-El Musician & Linos Rosetta. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-sun-el-musician-linos-rosetta-sounds-of-the-sun-vol-1 #NewMusicFriday #SAMusic
+🎧 Shakira: Gemini Major & Nasty C. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-gemini-major-nasty-c-shakira #NewMusicFriday #SAMusic
+🎧 Matured Sounds: Kabza De Small, Lerumo & PaRkz_The Dj. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-kabza-de-small-lerumo-parkz_the-dj-matured-sounds #NewMusicFriday #SAMusic
+🎧 Staan & Kyk: Mas Musiq & Scotts Maphuma. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-mas-musiq-scotts-maphuma-staan-kyk #NewMusicFriday #SAMusic
+🎧 The Ghetto Wave: Vigro Deep, Tycoon & Freddy K. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-vigro-deep-tycoon-freddy-k-the-ghetto-wave #NewMusicFriday #SAMusic
+🎧 Believer (Sun-El Musician, Drega & Kenza Remix): Lira, Sun-El Musician, Drega & Kenza. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-lira-sun-el-musician-drega-kenza-believer-sun-el-musician-drega-kenza-remix #NewMusicFriday #SAMusic
+🎧 Paradise: Maero, Steamzy_da_kid & DJ 2K. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-maero-steamzy_da_kid-dj-2k-paradise #NewMusicFriday #SAMusic
+🎧 Roots and Routes: Mlooda. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-mlooda-roots-and-routes #NewMusicFriday #SAMusic
+🎧 Malandza Mbilu: J JOHN & Sjava. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-j-john-sjava-malandza-mbilu #NewMusicFriday #SAMusic
+🎧 Bethii Bethii (Piano Remix) [feat. Anathii Deejay, Frostiano & El.Stephano]: Bello B, Miya, Kabza De Small & Dladla Mshunqisi. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-bello-b-miya-kabza-de-small-dladla-mshunqisi-bethii-bethii-piano-remix-feat-anat #NewMusicFriday #SAMusic
 ```
 
 ## 6. Artist / label outreach (send Friday)
@@ -99,9 +172,23 @@ Hi 👋🏾 iPlug GQ here. Your new release *<TITLE>* is featured on this week's
 <LINK>
 Fans can preview it and stream it straight from the page. We've attached your slide. Feel free to post it and tag @ipluggq 🙌🏾 Next drop? Submit it free on ipluggq.com/submit-music
 ```
-- **Dlala Thukzin & Zay Mkhize**: *EMBER (Intro)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-dlala-thukzin-zay-mkhize-ember-intro
-- **Heavy-K & Harmonize**: *Big Banker* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-heavy-k-harmonize-big-banker
-- **Heavy-K & Zimvo**: *Oluthando* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-heavy-k-zimvo-oluthando
-- **Aubrey Qwana & SANNERE**: *Iyalendezela* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-aubrey-qwana-sannere-iyalendezela
-- **Focalistic, Uncle Waffles & ShaunMusiq**: *2 Spin Jikeleza* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-focalistic-uncle-waffles-shaunmusiq-2-spin-jikeleza
-- **Mr Maker, Tycoon & Kelvin Momo**: *Ex Yakho* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-mr-maker-tycoon-kelvin-momo-ex-yakho
+- **Babalwa M & Stixx**: *Ataraxia* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-babalwa-m-stixx-ataraxia
+- **Tumza D'Kota, Kabza De Small, El.Stephano & Jacksman**: *Tsamaya Series 2* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-tumza-dkota-kabza-de-small-elstephano-jacksman-tsamaya-series-2
+- **LAFAM**: *THE ZULU AI* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-lafam-the-zulu-ai
+- **Kabza De Small, DJ Tira & Captain**: *Besithi Siyayidlalela (feat. Stakev)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-kabza-de-small-dj-tira-captain-besithi-siyayidlalela-feat-stakev
+- **Djy Vino, Xduppy & Kabelo Sings**: *WE WE WE (feat. Kabza De Small & DJ Maphorisa)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-djy-vino-xduppy-kabelo-sings-we-we-we-feat-kabza-de-small-dj-maphorisa
+- **Tyler ICU, KLY & Khalil Harrison**: *NKULUNKULU (feat. Ceeka RSA)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-tyler-icu-kly-khalil-harrison-nkulunkulu-feat-ceeka-rsa
+- **Aries Cooper, Cheez kiddo, Xduppy & Optimist Music ZA**: *Hey Bruh (feat. 031choppa & Benzoo)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-aries-cooper-cheez-kiddo-xduppy-optimist-music-za-hey-bruh-feat-031choppa-benzoo
+- **Al Xapo, Xduppy, Optimist Music ZA & Sleazy**: *Hamba No Baby* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-al-xapo-xduppy-optimist-music-za-sleazy-hamba-no-baby
+- **Nate, Aubrey Qwana & Sastii**: *Usunami* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-nate-aubrey-qwana-sastii-usunami
+- **Monique Bingham & Da Capo**: *MonoState Mix Crate 003: Mt Axel, 3 A.M. Session (DJ Mix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-monique-bingham-da-capo-monostate-mix-crate-003-mt-axel-3-am-session-dj-mix
+- **Sun-El Musician & Linos Rosetta**: *Sounds Of The Sun (Vol. 1)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-sun-el-musician-linos-rosetta-sounds-of-the-sun-vol-1
+- **Gemini Major & Nasty C**: *Shakira* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-gemini-major-nasty-c-shakira
+- **Kabza De Small, Lerumo & PaRkz_The Dj**: *Matured Sounds* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-kabza-de-small-lerumo-parkz_the-dj-matured-sounds
+- **Mas Musiq & Scotts Maphuma**: *Staan & Kyk* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-mas-musiq-scotts-maphuma-staan-kyk
+- **Vigro Deep, Tycoon & Freddy K**: *The Ghetto Wave* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-vigro-deep-tycoon-freddy-k-the-ghetto-wave
+- **Lira, Sun-El Musician, Drega & Kenza**: *Believer (Sun-El Musician, Drega & Kenza Remix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-lira-sun-el-musician-drega-kenza-believer-sun-el-musician-drega-kenza-remix
+- **Maero, Steamzy_da_kid & DJ 2K**: *Paradise* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-maero-steamzy_da_kid-dj-2k-paradise
+- **Mlooda**: *Roots and Routes* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-mlooda-roots-and-routes
+- **J JOHN & Sjava**: *Malandza Mbilu* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-j-john-sjava-malandza-mbilu
+- **Bello B, Miya, Kabza De Small & Dladla Mshunqisi**: *Bethii Bethii (Piano Remix) [feat. Anathii Deejay, Frostiano & El.Stephano]* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-bello-b-miya-kabza-de-small-dladla-mshunqisi-bethii-bethii-piano-remix-feat-anat
