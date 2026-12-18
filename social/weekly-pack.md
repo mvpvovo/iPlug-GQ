@@ -1,10 +1,10 @@
-# iPlug GQ – Weekly social pack (17–20 Dec)
+# iPlug GQ – Weekly social pack (18–20 Dec)
 
 Generated from events.csv. Copy, paste and post. Tag the venue and promoter in every post, because their reposts bring you new followers.
 
 ## 1. WhatsApp Channel / Status broadcast (post Wednesday 12:00)
 ```
-🔌 *iPlug GQ Weekly Drop*: 17–20 Dec
+🔌 *iPlug GQ Weekly Drop*: 18–20 Dec
 Gqeberha is outside 🌴🔥
 
 📅 *Fri 18 Dec*: NMB Stadium Women's Night Run & Walk: Family Edition
@@ -35,7 +35,7 @@ Forward this to your squad 🙌🏾
 
 Slide 1: cover graphic "THIS WEEKEND IN GQ" plus the date. Slides 2–10: one flyer per slide (start with the free events and the Sponsored pick).
 ```
-This weekend in GQ 🔌 17–20 Dec
+This weekend in GQ 🔌 18–20 Dec
 
 5 gigs, 0 free entry. Swipe and tag who you're pulling up with 👀
 
