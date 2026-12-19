@@ -1,15 +1,11 @@
-# iPlug GQ – Weekly social pack (18–20 Dec)
+# iPlug GQ – Weekly social pack (19–20 Dec)
 
 Generated from events.csv. Copy, paste and post. Tag the venue and promoter in every post, because their reposts bring you new followers.
 
 ## 1. WhatsApp Channel / Status broadcast (post Wednesday 12:00)
 ```
-🔌 *iPlug GQ Weekly Drop*: 18–20 Dec
+🔌 *iPlug GQ Weekly Drop*: 19–20 Dec
 Gqeberha is outside 🌴🔥
-
-📅 *Fri 18 Dec*: NMB Stadium Women's Night Run & Walk: Family Edition
-📍 Nelson Mandela Bay Stadium
-🔗 https://ipluggq.com/events/149-nmb-stadium-womens-night-run-and-walk-family-edition-nelson-mandela-ba.html
 
 📅 *Sat 19 Dec*: Summer Yethu: Cairo CPT
 📍 Eskwerini Wells Estate
@@ -27,7 +23,7 @@ Gqeberha is outside 🌴🔥
 📍 Happy Valley
 🔗 https://ipluggq.com/events/56-summer-so-sweet-2026-pulse-of-the-bay-picnic-happy-valley.html
 
-See all 5 gigs 👉 https://ipluggq.com/this-weekend.html
+See all 4 gigs 👉 https://ipluggq.com/this-weekend.html
 Forward this to your squad 🙌🏾
 ```
 
@@ -35,11 +31,10 @@ Forward this to your squad 🙌🏾
 
 Slide 1: cover graphic "THIS WEEKEND IN GQ" plus the date. Slides 2–10: one flyer per slide (start with the free events and the Sponsored pick).
 ```
-This weekend in GQ 🔌 18–20 Dec
+This weekend in GQ 🔌 19–20 Dec
 
-5 gigs, 0 free entry. Swipe and tag who you're pulling up with 👀
+4 gigs, 0 free entry. Swipe and tag who you're pulling up with 👀
 
-▪️ Fri 18 Dec: NMB Stadium Women's Night Run & Walk: Family Edition @ Nelson Mandela Bay Stadium
 ▪️ Sat 19 Dec: Summer Yethu: Cairo CPT @ Eskwerini Wells Estate
 ▪️ Sat 19 Dec: Number 016 Picasso Birthday Celebration @ Oom Cola Gqalane's Tavern
 ▪️ Sat 19 Dec: Hotstix Mabuse Live @ The One Room
@@ -54,7 +49,6 @@ Full guide + directions: link in bio (ipluggq.com/this-weekend)
 ```
 HOOK (0–2s, text on screen): "POV: you live in GQ and have no plans this weekend 😩"
 BEAT DROP → quick cuts of 4–6 flyers (1.5s each) with a text overlay of day + venue
-  • Fri 18 Dec | NMB Stadium Women's Night Run & Walk: Family Edition | Nelson Mandela Bay Stadium
   • Sat 19 Dec | Summer Yethu: Cairo CPT | Eskwerini Wells Estate
   • Sat 19 Dec | Number 016 Picasso Birthday Celebration | Oom Cola Gqalane's Tavern
   • Sat 19 Dec | Hotstix Mabuse Live | The One Room
@@ -65,7 +59,6 @@ Sound: whatever amapiano track is trending this week. Caption: "Which one are yo
 
 ## 4. X / Facebook groups (one post per event, Thu–Sat)
 ```
-NMB Stadium Women's Night Run & Walk: Family Edition 📍 Nelson Mandela Bay Stadium · Fri 18 Dec. https://ipluggq.com/events/149-nmb-stadium-womens-night-run-and-walk-family-edition-nelson-mandela-ba.html #Gqeberha #iPlugGQ
 Summer Yethu: Cairo CPT 📍 Eskwerini Wells Estate · Sat 19 Dec. https://ipluggq.com/events/137-summer-yethu-cairo-cpt-eskwerini-wells-estate.html #Gqeberha #iPlugGQ
 Number 016 Picasso Birthday Celebration 📍 Oom Cola Gqalane's Tavern · Sat 19 Dec. https://ipluggq.com/events/119-number-016-picasso-birthday-celebration-oom-cola-gqalanes-tavern.html #Gqeberha #iPlugGQ
 Hotstix Mabuse Live 📍 The One Room · Sat 19 Dec. https://ipluggq.com/events/150-hotstix-mabuse-live-the-one-room.html #Gqeberha #iPlugGQ
@@ -80,7 +73,7 @@ Hi 👋🏾 iPlug GQ here. Your event is live on Gqeberha's gig guide 🔥
 <EVENT LINK>
 Feel free to share it on your status and pages, because the page includes directions and a WhatsApp share button. We list future events for free. Just send us the flyer every week 🙌🏾
 ```
-Venues this week: Eskwerini Wells Estate, Happy Valley, Nelson Mandela Bay Stadium, Oom Cola Gqalane's Tavern, The One Room
+Venues this week: Eskwerini Wells Estate, Happy Valley, Oom Cola Gqalane's Tavern, The One Room
 
 ## 6. Sell tickets with iPlug GQ (promoter network)
 
@@ -91,4 +84,4 @@ Send this to organisers who sell on Quicket. Once they add you, paste your uniqu
 Hi 👋🏾 iPlug GQ here. Your event is listed free on Gqeberha's gig guide 🔥
 Want us to sell tickets for you too? Add *iPlug GQ* to your Quicket promoter network (10% per ticket). We'll put a Get Tickets button on your listing and push it on our WhatsApp, IG and TikTok. You only pay on tickets we actually sell 🎟️🙌🏾
 ```
-Events not marked free and without a ticket link yet: NMB Stadium Women's Night Run & Walk: Family Edition @ Nelson Mandela Bay Stadium, Summer Yethu: Cairo CPT @ Eskwerini Wells Estate, Number 016 Picasso Birthday Celebration @ Oom Cola Gqalane's Tavern, Summer So Sweet 2026: Pulse of the Bay Picnic @ Happy Valley
+Events not marked free and without a ticket link yet: Summer Yethu: Cairo CPT @ Eskwerini Wells Estate, Number 016 Picasso Birthday Celebration @ Oom Cola Gqalane's Tavern, Summer So Sweet 2026: Pulse of the Bay Picnic @ Happy Valley
