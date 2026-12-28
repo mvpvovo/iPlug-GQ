@@ -1,21 +1,17 @@
-# iPlug GQ – Weekly social pack (27–27 Dec)
+# iPlug GQ – Weekly social pack (31–3 Jan)
 
 Generated from events.csv. Copy, paste and post. Tag the venue and promoter in every post, because their reposts bring you new followers.
 
 ## 1. WhatsApp Channel / Status broadcast (post Wednesday 12:00)
 ```
-🔌 *iPlug GQ Weekly Drop*: 27–27 Dec
+🔌 *iPlug GQ Weekly Drop*: 31–3 Jan
 Gqeberha is outside 🌴🔥
 
-📅 *Sun 27 Dec*: Soul Sundaze
-📍 Monde's Lifestyle Lounge
-🔗 https://ipluggq.com/events/141-soul-sundaze-mondes-lifestyle-lounge.html
+📅 *Thu 31 Dec*: Sinazo Zonke Summer Season: New Year's Eve Beach Party
+📍 Hobie Beach  🆓 FREE
+🔗 https://ipluggq.com/events/136-sinazo-zonke-summer-season-new-years-eve-beach-party-hobie-beach.html
 
-📅 *Sun 27 Dec*: Ebubeleni Music Festival — 15 Years of Greatness
-📍 Nelson Mandela Bay Stadium
-🔗 https://ipluggq.com/events/64-ebubeleni-music-festival-15-years-of-greatness-nelson-mandela-bay-stad.html
-
-See all 2 gigs 👉 https://ipluggq.com/this-weekend.html
+See all 1 gigs 👉 https://ipluggq.com/this-weekend.html
 Forward this to your squad 🙌🏾
 ```
 
@@ -23,12 +19,11 @@ Forward this to your squad 🙌🏾
 
 Slide 1: cover graphic "THIS WEEKEND IN GQ" plus the date. Slides 2–10: one flyer per slide (start with the free events and the Sponsored pick).
 ```
-This weekend in GQ 🔌 27–27 Dec
+This weekend in GQ 🔌 31–3 Jan
 
-2 gigs, 0 free entry. Swipe and tag who you're pulling up with 👀
+1 gigs, 1 free entry. Swipe and tag who you're pulling up with 👀
 
-▪️ Sun 27 Dec: Soul Sundaze @ Monde's Lifestyle Lounge
-▪️ Sun 27 Dec: Ebubeleni Music Festival — 15 Years of Greatness @ Nelson Mandela Bay Stadium
+▪️ Thu 31 Dec: Sinazo Zonke Summer Season: New Year's Eve Beach Party @ Hobie Beach
 
 Full guide + directions: link in bio (ipluggq.com/this-weekend)
 
@@ -39,16 +34,14 @@ Full guide + directions: link in bio (ipluggq.com/this-weekend)
 ```
 HOOK (0–2s, text on screen): "POV: you live in GQ and have no plans this weekend 😩"
 BEAT DROP → quick cuts of 4–6 flyers (1.5s each) with a text overlay of day + venue
-  • Sun 27 Dec | Soul Sundaze | Monde's Lifestyle Lounge
-  • Sun 27 Dec | Ebubeleni Music Festival — 15 Years of Greatness | Nelson Mandela Bay Stadium
+  • Thu 31 Dec | Sinazo Zonke Summer Season: New Year's Eve Beach Party | Hobie Beach
 END CARD: "All the gigs → ipluggq.com 🔌 Follow for the weekly drop"
 Sound: whatever amapiano track is trending this week. Caption: "Which one are you pulling up to? 👇🏾"
 ```
 
 ## 4. X / Facebook groups (one post per event, Thu–Sat)
 ```
-Soul Sundaze 📍 Monde's Lifestyle Lounge · Sun 27 Dec. https://ipluggq.com/events/141-soul-sundaze-mondes-lifestyle-lounge.html #Gqeberha #iPlugGQ
-Ebubeleni Music Festival — 15 Years of Greatness 📍 Nelson Mandela Bay Stadium · Sun 27 Dec. https://ipluggq.com/events/64-ebubeleni-music-festival-15-years-of-greatness-nelson-mandela-bay-stad.html #Gqeberha #iPlugGQ
+Sinazo Zonke Summer Season: New Year's Eve Beach Party 📍 Hobie Beach · Thu 31 Dec. Free entry 🆓 https://ipluggq.com/events/136-sinazo-zonke-summer-season-new-years-eve-beach-party-hobie-beach.html #Gqeberha #iPlugGQ
 ```
 
 ## 5. Venue / promoter outreach (send Thursday)
@@ -59,7 +52,7 @@ Hi 👋🏾 iPlug GQ here. Your event is live on Gqeberha's gig guide 🔥
 <EVENT LINK>
 Feel free to share it on your status and pages, because the page includes directions and a WhatsApp share button. We list future events for free. Just send us the flyer every week 🙌🏾
 ```
-Venues this week: Monde's Lifestyle Lounge, Nelson Mandela Bay Stadium
+Venues this week: Hobie Beach
 
 ## 6. Sell tickets with iPlug GQ (promoter network)
 
@@ -68,4 +61,3 @@ Send this to organisers who sell on Quicket. Once they add you, paste your uniqu
 Hi 👋🏾 iPlug GQ here. Your event is listed free on Gqeberha's gig guide 🔥
 Want us to sell tickets for you too? Add *iPlug GQ* to your Quicket promoter network (10% per ticket). We'll put a Get Tickets button on your listing and push it on our WhatsApp, IG and TikTok. You only pay on tickets we actually sell 🎟️🙌🏾
 ```
-Events not marked free and without a ticket link yet: Soul Sundaze @ Monde's Lifestyle Lounge, Ebubeleni Music Festival — 15 Years of Greatness @ Nelson Mandela Bay Stadium
