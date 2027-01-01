@@ -1,6 +1,6 @@
-# iPlug GQ: New Music Friday pack (25 December 2026)
+# iPlug GQ: New Music Friday pack (1 January 2027)
 
-Generated from music-releases.json. **13 new release(s)** this week, 0 from the Eastern Cape.
+Generated from music-releases.json. **8 new release(s)** this week, 0 from the Eastern Cape.
 
 **Images:** `social/nmf/latest/`. `slide-01.jpg` … are the Instagram carousel (post them in order). `story.jpg` is for your Instagram story and WhatsApp Status.
 
@@ -8,60 +8,40 @@ Tip: tag every artist in the carousel and send them the outreach message (sectio
 
 ## 1. WhatsApp Channel / broadcast (Friday 09:00)
 ```
-🎧 *NEW MUSIC FRIDAY*: 25 December 2026
-13 fresh drops from Mzansi 🔥
+🎧 *NEW MUSIC FRIDAY*: 1 January 2027
+8 fresh drops from Mzansi 🔥
 
-▶️ *CANA & BACKWOODS*: Boy deno, DJ Maphorisa & Focalistic  (⭐ PICK)
+▶️ *NYE 2027: Soulection (DJ Mix)*: Tyla  (⭐ PICK)
+   Amapiano · Album
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-tyla-nye-2027-soulection-dj-mix
+
+▶️ *Destiny RE.EXPERIENCE[D] [DJ Mix] [DJ Mix]*: Stakev & Kabza De Small  (⭐ PICK)
+   Amapiano · Album
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-stakev-kabza-de-small-destiny-reexperienced-dj-mix-dj-mix
+
+▶️ *Afrobeats: December 2026 (DJ Mix)*: Mas Musiq & Eve  (⭐ PICK)
    Afro-pop · Album
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-boy-deno-dj-maphorisa-focalistic-cana-backwoods
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-mas-musiq-eve-afrobeats-december-2026-dj-mix
 
-▶️ *Red Bull Symphonic - Kelvin Momo (Live)*: Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra  (⭐ PICK)
-   Amapiano · Album
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-kelvin-momo-adam-howard-egoli-symphonic-orchestra-red-bull-symphonic-kelvin-momo
-
-▶️ *BOROKO KENG 2*: Mellow & Sleazy, Optimist Music ZA, Focalistic & Benzoo  (⭐ PICK)
-   Amapiano · Album
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-mellow-sleazy-optimist-music-za-focalistic-benzoo-boroko-keng-2
-
-▶️ *The Darque Experience, Ep. 003 (DJ Mix)*: Darque & Mpho.Wav
-   Afro House · Album
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-darque-mphowav-the-darque-experience-ep-003-dj-mix
-
-▶️ *Moonshine Present 013: WeAreAllChemicals (DJ Mix)*: Uncle Waffles, Royal Musiq, BXKS & DJ Lag
-   Amapiano · Album
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-uncle-waffles-royal-musiq-bxks-dj-lag-moonshine-present-013-weareallchemicals-dj
-
-▶️ *BADDIE*: Uncle Waffles, Skillibeng & Ice Beats Slide
-   Amapiano · Single
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-uncle-waffles-skillibeng-ice-beats-slide-baddie
-
-▶️ *Bayeza*: Al Xapo, Scotts Maphuma, Optimist Music ZA & Benzoo
-   Amapiano · Single
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-al-xapo-scotts-maphuma-optimist-music-za-benzoo-bayeza
-
-▶️ *Zaka Zaka Money (feat. 031choppa, Royal Musiq & Xduppy)*: Shoes Meister, DJ Smallz & Ice Beats Slide
-   Amapiano · Single
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-shoes-meister-dj-smallz-ice-beats-slide-zaka-zaka-money-feat-031choppa-royal-mus
-
-▶️ *R&B ONLY, New, Now, Next: MINI SKRRT (DJ Mix)*: Tyla
-   R&B · Album
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-tyla-rb-only-new-now-next-mini-skrrt-dj-mix
-
-▶️ *Race Day Rev-Up: Las Vegas (DJ Mix)*: Destiny's Child, Tyla, Skillibeng & Gunna
-   Amapiano · Album
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-destinys-child-tyla-skillibeng-gunna-race-day-rev-up-las-vegas-dj-mix
-
-▶️ *Anjunadeep The Yearbook 2026*: Zakes Bantwini & Sun-El Musician
-   Afro House · Album
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-zakes-bantwini-sun-el-musician-anjunadeep-the-yearbook-2026
-
-▶️ *Anjunadeep The Yearbook 2026 (DJ Mix)*: Zakes Bantwini & Sun-El Musician
-   Afro House · Album
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-zakes-bantwini-sun-el-musician-anjunadeep-the-yearbook-2026-dj-mix
-
-▶️ *Santa’s Afro Set (DJ Mix)*: Jnr SA, DJ Maphorisa, Ami Faku & Kabza De Small
+▶️ *Afrobeats: December 2026 (DJ Mix)*: LuuDadeejay
    Afro-pop · Album
-   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-jnr-sa-dj-maphorisa-ami-faku-kabza-de-small-santas-afro-set-dj-mix
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-luudadeejay-afrobeats-december-2026-dj-mix
+
+▶️ *Stay True Selection 003: Kudbeu (DJ Mix)*: Poizen, Earful Soul & Kabza De Small
+   Amapiano · Album
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-poizen-earful-soul-kabza-de-small-stay-true-selection-003-kudbeu-dj-mix
+
+▶️ *REVIVAL II*: Artwork Sounds, Hypaphonik, Kabza De Small & Sino Msolo
+   Amapiano · Album
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-artwork-sounds-hypaphonik-kabza-de-small-sino-msolo-revival-ii
+
+▶️ *CasaLoco: DJ Lord OTB, Kojo Manuel (DJ Mix)*: The Real Prechly, Shallipopi, Tebogo G Mashego, Mr Pilato & Ego Slimflow
+   Afro-pop · Album
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-the-real-prechly-shallipopi-tebogo-g-mashego-mr-pilato-ego-slimflow-casaloco-dj-
+
+▶️ *iNjabulo*: vincii 929, Heavy-K, Picasso Jr & Arcader
+   Afro-pop · Single
+   https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf#r-vincii-929-heavy-k-picasso-jr-arcader-injabulo
 
 Preview every track in 30 seconds 👉 https://ipluggq.com/music-friday.html?utm_source=whatsapp&utm_medium=social&utm_campaign=nmf
 Which one's on repeat this weekend? Reply 👇🏾
@@ -69,39 +49,38 @@ Which one's on repeat this weekend? Reply 👇🏾
 
 ## 2. Instagram carousel caption (Friday 12:00)
 ```
-NEW MUSIC FRIDAY 🎧 25 December 2026
+NEW MUSIC FRIDAY 🎧 1 January 2027
 
-13 new drops you need in your rotation this weekend. Swipe 👉🏾
+8 new drops you need in your rotation this weekend. Swipe 👉🏾
 
-2. CANA & BACKWOODS: Boy deno, DJ Maphorisa & Focalistic
-3. Red Bull Symphonic - Kelvin Momo (Live): Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra
-4. BOROKO KENG 2: Mellow & Sleazy, Optimist Music ZA, Focalistic & Benzoo
-5. The Darque Experience, Ep. 003 (DJ Mix): Darque & Mpho.Wav
-6. Moonshine Present 013: WeAreAllChemicals (DJ Mix): Uncle Waffles, Royal Musiq, BXKS & DJ Lag
-7. BADDIE: Uncle Waffles, Skillibeng & Ice Beats Slide
-8. Bayeza: Al Xapo, Scotts Maphuma, Optimist Music ZA & Benzoo
-9. Zaka Zaka Money (feat. 031choppa, Royal Musiq & Xduppy): Shoes Meister, DJ Smallz & Ice Beats Slide
-…plus 5 more on the site
+2. NYE 2027: Soulection (DJ Mix): Tyla
+3. Destiny RE.EXPERIENCE[D] [DJ Mix] [DJ Mix]: Stakev & Kabza De Small
+4. Afrobeats: December 2026 (DJ Mix): Mas Musiq & Eve
+5. Afrobeats: December 2026 (DJ Mix): LuuDadeejay
+6. Stay True Selection 003: Kudbeu (DJ Mix): Poizen, Earful Soul & Kabza De Small
+7. REVIVAL II: Artwork Sounds, Hypaphonik, Kabza De Small & Sino Msolo
+8. CasaLoco: DJ Lord OTB, Kojo Manuel (DJ Mix): The Real Prechly, Shallipopi, Tebogo G Mashego, Mr Pilato & Ego Slimflow
+9. iNjabulo: vincii 929, Heavy-K, Picasso Jr & Arcader
 
 ▶️ Preview every track in 30 seconds: link in bio
 🎤 Artists: submit your music free on ipluggq.com/submit-music
 
 Drop a 🔥 on your favourite and tag who needs to hear it.
 
-#NewMusicFriday #NMF #SAMusic #Mzansi #Gqeberha #EasternCape #iPlugGQ #AfroHouse #AfroPop #Amapiano #SARnB
+#NewMusicFriday #NMF #SAMusic #Mzansi #Gqeberha #EasternCape #iPlugGQ #AfroPop #Amapiano
 ```
-**Tag these artists on the slides:** Boy deno, DJ Maphorisa & Focalistic, Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra, Mellow & Sleazy, Optimist Music ZA, Focalistic & Benzoo, Darque & Mpho.Wav, Uncle Waffles, Royal Musiq, BXKS & DJ Lag, Uncle Waffles, Skillibeng & Ice Beats Slide, Al Xapo, Scotts Maphuma, Optimist Music ZA & Benzoo, Shoes Meister, DJ Smallz & Ice Beats Slide
+**Tag these artists on the slides:** Tyla, Stakev & Kabza De Small, Mas Musiq & Eve, LuuDadeejay, Poizen, Earful Soul & Kabza De Small, Artwork Sounds, Hypaphonik, Kabza De Small & Sino Msolo, The Real Prechly, Shallipopi, Tebogo G Mashego, Mr Pilato & Ego Slimflow, vincii 929, Heavy-K, Picasso Jr & Arcader
 
 ## 3. Reels / TikTok script (15–30 s)
 ```
 HOOK (0–2s, text): "New music Friday in Mzansi. Which one wins? 👀"
 Use the 30-second preview from the site as the sound for each clip (screen-record ipluggq.com/music-friday while it plays),
 or film yourself reacting to each one. 3–4 s per track:
-  • CANA & BACKWOODS: Boy deno, DJ Maphorisa & Focalistic  [text overlay: Afro-pop]
-  • Red Bull Symphonic - Kelvin Momo (Live): Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra  [text overlay: Amapiano]
-  • BOROKO KENG 2: Mellow & Sleazy, Optimist Music ZA, Focalistic & Benzoo  [text overlay: Amapiano]
-  • The Darque Experience, Ep. 003 (DJ Mix): Darque & Mpho.Wav  [text overlay: Afro House]
-  • Moonshine Present 013: WeAreAllChemicals (DJ Mix): Uncle Waffles, Royal Musiq, BXKS & DJ Lag  [text overlay: Amapiano]
+  • NYE 2027: Soulection (DJ Mix): Tyla  [text overlay: Amapiano]
+  • Destiny RE.EXPERIENCE[D] [DJ Mix] [DJ Mix]: Stakev & Kabza De Small  [text overlay: Amapiano]
+  • Afrobeats: December 2026 (DJ Mix): Mas Musiq & Eve  [text overlay: Afro-pop]
+  • Afrobeats: December 2026 (DJ Mix): LuuDadeejay  [text overlay: Afro-pop]
+  • Stay True Selection 003: Kudbeu (DJ Mix): Poizen, Earful Soul & Kabza De Small  [text overlay: Amapiano]
 END CARD: "Preview them all → ipluggq.com 🔌 Follow for every Friday drop"
 CAPTION: "Rate this week's drops 1–10 👇🏾 #NewMusicFriday #Amapiano #SAMusic #iPlugGQ"
 ```
@@ -109,24 +88,19 @@ CAPTION: "Rate this week's drops 1–10 👇🏾 #NewMusicFriday #Amapiano #SAMu
 ## 4. Instagram story / WhatsApp Status (post story.jpg)
 
 - Add a **link sticker** → `https://ipluggq.com/music-friday.html?utm_source=instagram_story&utm_medium=social&utm_campaign=nmf`
-- Add a **poll sticker**: "CANA & BACKWOODS" vs "Red Bull Symphonic - Kelvin Momo (Live)"
+- Add a **poll sticker**: "NYE 2027: Soulection (DJ Mix)" vs "Destiny RE.EXPERIENCE[D] [DJ Mix] [DJ Mix]"
 - Second story: a **slider sticker** 🔥 on the Editor's Pick
 
 ## 5. X / Facebook (one per track, Fri–Sun)
 ```
-🎧 CANA & BACKWOODS: Boy deno, DJ Maphorisa & Focalistic. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-boy-deno-dj-maphorisa-focalistic-cana-backwoods #NewMusicFriday #SAMusic
-🎧 Red Bull Symphonic - Kelvin Momo (Live): Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-kelvin-momo-adam-howard-egoli-symphonic-orchestra-red-bull-symphonic-kelvin-momo #NewMusicFriday #SAMusic
-🎧 BOROKO KENG 2: Mellow & Sleazy, Optimist Music ZA, Focalistic & Benzoo. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-mellow-sleazy-optimist-music-za-focalistic-benzoo-boroko-keng-2 #NewMusicFriday #SAMusic
-🎧 The Darque Experience, Ep. 003 (DJ Mix): Darque & Mpho.Wav. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-darque-mphowav-the-darque-experience-ep-003-dj-mix #NewMusicFriday #SAMusic
-🎧 Moonshine Present 013: WeAreAllChemicals (DJ Mix): Uncle Waffles, Royal Musiq, BXKS & DJ Lag. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-uncle-waffles-royal-musiq-bxks-dj-lag-moonshine-present-013-weareallchemicals-dj #NewMusicFriday #SAMusic
-🎧 BADDIE: Uncle Waffles, Skillibeng & Ice Beats Slide. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-uncle-waffles-skillibeng-ice-beats-slide-baddie #NewMusicFriday #SAMusic
-🎧 Bayeza: Al Xapo, Scotts Maphuma, Optimist Music ZA & Benzoo. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-al-xapo-scotts-maphuma-optimist-music-za-benzoo-bayeza #NewMusicFriday #SAMusic
-🎧 Zaka Zaka Money (feat. 031choppa, Royal Musiq & Xduppy): Shoes Meister, DJ Smallz & Ice Beats Slide. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-shoes-meister-dj-smallz-ice-beats-slide-zaka-zaka-money-feat-031choppa-royal-mus #NewMusicFriday #SAMusic
-🎧 R&B ONLY, New, Now, Next: MINI SKRRT (DJ Mix): Tyla. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-tyla-rb-only-new-now-next-mini-skrrt-dj-mix #NewMusicFriday #SAMusic
-🎧 Race Day Rev-Up: Las Vegas (DJ Mix): Destiny's Child, Tyla, Skillibeng & Gunna. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-destinys-child-tyla-skillibeng-gunna-race-day-rev-up-las-vegas-dj-mix #NewMusicFriday #SAMusic
-🎧 Anjunadeep The Yearbook 2026: Zakes Bantwini & Sun-El Musician. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-zakes-bantwini-sun-el-musician-anjunadeep-the-yearbook-2026 #NewMusicFriday #SAMusic
-🎧 Anjunadeep The Yearbook 2026 (DJ Mix): Zakes Bantwini & Sun-El Musician. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-zakes-bantwini-sun-el-musician-anjunadeep-the-yearbook-2026-dj-mix #NewMusicFriday #SAMusic
-🎧 Santa’s Afro Set (DJ Mix): Jnr SA, DJ Maphorisa, Ami Faku & Kabza De Small. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-jnr-sa-dj-maphorisa-ami-faku-kabza-de-small-santas-afro-set-dj-mix #NewMusicFriday #SAMusic
+🎧 NYE 2027: Soulection (DJ Mix): Tyla. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-tyla-nye-2027-soulection-dj-mix #NewMusicFriday #SAMusic
+🎧 Destiny RE.EXPERIENCE[D] [DJ Mix] [DJ Mix]: Stakev & Kabza De Small. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-stakev-kabza-de-small-destiny-reexperienced-dj-mix-dj-mix #NewMusicFriday #SAMusic
+🎧 Afrobeats: December 2026 (DJ Mix): Mas Musiq & Eve. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-mas-musiq-eve-afrobeats-december-2026-dj-mix #NewMusicFriday #SAMusic
+🎧 Afrobeats: December 2026 (DJ Mix): LuuDadeejay. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-luudadeejay-afrobeats-december-2026-dj-mix #NewMusicFriday #SAMusic
+🎧 Stay True Selection 003: Kudbeu (DJ Mix): Poizen, Earful Soul & Kabza De Small. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-poizen-earful-soul-kabza-de-small-stay-true-selection-003-kudbeu-dj-mix #NewMusicFriday #SAMusic
+🎧 REVIVAL II: Artwork Sounds, Hypaphonik, Kabza De Small & Sino Msolo. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-artwork-sounds-hypaphonik-kabza-de-small-sino-msolo-revival-ii #NewMusicFriday #SAMusic
+🎧 CasaLoco: DJ Lord OTB, Kojo Manuel (DJ Mix): The Real Prechly, Shallipopi, Tebogo G Mashego, Mr Pilato & Ego Slimflow. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-the-real-prechly-shallipopi-tebogo-g-mashego-mr-pilato-ego-slimflow-casaloco-dj- #NewMusicFriday #SAMusic
+🎧 iNjabulo: vincii 929, Heavy-K, Picasso Jr & Arcader. New this Friday on iPlug GQ. Preview it 👉 https://ipluggq.com/music-friday.html?utm_source=x&utm_medium=social&utm_campaign=nmf#r-vincii-929-heavy-k-picasso-jr-arcader-injabulo #NewMusicFriday #SAMusic
 ```
 
 ## 6. Artist / label outreach (send Friday)
@@ -137,16 +111,11 @@ Hi 👋🏾 iPlug GQ here. Your new release *<TITLE>* is featured on this week's
 <LINK>
 Fans can preview it and stream it straight from the page. We've attached your slide. Feel free to post it and tag @ipluggq 🙌🏾 Next drop? Submit it free on ipluggq.com/submit-music
 ```
-- **Boy deno, DJ Maphorisa & Focalistic**: *CANA & BACKWOODS* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-boy-deno-dj-maphorisa-focalistic-cana-backwoods
-- **Kelvin Momo, Adam Howard & Egoli Symphonic Orchestra**: *Red Bull Symphonic - Kelvin Momo (Live)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-kelvin-momo-adam-howard-egoli-symphonic-orchestra-red-bull-symphonic-kelvin-momo
-- **Mellow & Sleazy, Optimist Music ZA, Focalistic & Benzoo**: *BOROKO KENG 2* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-mellow-sleazy-optimist-music-za-focalistic-benzoo-boroko-keng-2
-- **Darque & Mpho.Wav**: *The Darque Experience, Ep. 003 (DJ Mix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-darque-mphowav-the-darque-experience-ep-003-dj-mix
-- **Uncle Waffles, Royal Musiq, BXKS & DJ Lag**: *Moonshine Present 013: WeAreAllChemicals (DJ Mix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-uncle-waffles-royal-musiq-bxks-dj-lag-moonshine-present-013-weareallchemicals-dj
-- **Uncle Waffles, Skillibeng & Ice Beats Slide**: *BADDIE* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-uncle-waffles-skillibeng-ice-beats-slide-baddie
-- **Al Xapo, Scotts Maphuma, Optimist Music ZA & Benzoo**: *Bayeza* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-al-xapo-scotts-maphuma-optimist-music-za-benzoo-bayeza
-- **Shoes Meister, DJ Smallz & Ice Beats Slide**: *Zaka Zaka Money (feat. 031choppa, Royal Musiq & Xduppy)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-shoes-meister-dj-smallz-ice-beats-slide-zaka-zaka-money-feat-031choppa-royal-mus
-- **Tyla**: *R&B ONLY, New, Now, Next: MINI SKRRT (DJ Mix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-tyla-rb-only-new-now-next-mini-skrrt-dj-mix
-- **Destiny's Child, Tyla, Skillibeng & Gunna**: *Race Day Rev-Up: Las Vegas (DJ Mix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-destinys-child-tyla-skillibeng-gunna-race-day-rev-up-las-vegas-dj-mix
-- **Zakes Bantwini & Sun-El Musician**: *Anjunadeep The Yearbook 2026* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-zakes-bantwini-sun-el-musician-anjunadeep-the-yearbook-2026
-- **Zakes Bantwini & Sun-El Musician**: *Anjunadeep The Yearbook 2026 (DJ Mix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-zakes-bantwini-sun-el-musician-anjunadeep-the-yearbook-2026-dj-mix
-- **Jnr SA, DJ Maphorisa, Ami Faku & Kabza De Small**: *Santa’s Afro Set (DJ Mix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-jnr-sa-dj-maphorisa-ami-faku-kabza-de-small-santas-afro-set-dj-mix
+- **Tyla**: *NYE 2027: Soulection (DJ Mix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-tyla-nye-2027-soulection-dj-mix
+- **Stakev & Kabza De Small**: *Destiny RE.EXPERIENCE[D] [DJ Mix] [DJ Mix]* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-stakev-kabza-de-small-destiny-reexperienced-dj-mix-dj-mix
+- **Mas Musiq & Eve**: *Afrobeats: December 2026 (DJ Mix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-mas-musiq-eve-afrobeats-december-2026-dj-mix
+- **LuuDadeejay**: *Afrobeats: December 2026 (DJ Mix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-luudadeejay-afrobeats-december-2026-dj-mix
+- **Poizen, Earful Soul & Kabza De Small**: *Stay True Selection 003: Kudbeu (DJ Mix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-poizen-earful-soul-kabza-de-small-stay-true-selection-003-kudbeu-dj-mix
+- **Artwork Sounds, Hypaphonik, Kabza De Small & Sino Msolo**: *REVIVAL II* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-artwork-sounds-hypaphonik-kabza-de-small-sino-msolo-revival-ii
+- **The Real Prechly, Shallipopi, Tebogo G Mashego, Mr Pilato & Ego Slimflow**: *CasaLoco: DJ Lord OTB, Kojo Manuel (DJ Mix)* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-the-real-prechly-shallipopi-tebogo-g-mashego-mr-pilato-ego-slimflow-casaloco-dj-
+- **vincii 929, Heavy-K, Picasso Jr & Arcader**: *iNjabulo* → https://ipluggq.com/music-friday.html?utm_source=artist_share&utm_medium=social&utm_campaign=nmf#r-vincii-929-heavy-k-picasso-jr-arcader-injabulo
