@@ -1,10 +1,10 @@
-# iPlug GQ – Weekly social pack (1–3 Jan)
+# iPlug GQ – Weekly social pack (2–3 Jan)
 
 Generated from events.csv. Copy, paste and post. Tag the venue and promoter in every post, because their reposts bring you new followers.
 
 ## 1. WhatsApp Channel / Status broadcast (post Wednesday 12:00)
 ```
-🔌 *iPlug GQ Weekly Drop*: 1–3 Jan
+🔌 *iPlug GQ Weekly Drop*: 2–3 Jan
 Gqeberha is outside 🌴🔥
 
 See all 0 gigs 👉 https://ipluggq.com/this-weekend.html
@@ -15,7 +15,7 @@ Forward this to your squad 🙌🏾
 
 Slide 1: cover graphic "THIS WEEKEND IN GQ" plus the date. Slides 2–10: one flyer per slide (start with the free events and the Sponsored pick).
 ```
-This weekend in GQ 🔌 1–3 Jan
+This weekend in GQ 🔌 2–3 Jan
 
 0 gigs, 0 free entry. Swipe and tag who you're pulling up with 👀
 
